@@ -9,10 +9,10 @@ XMLはテキストエディタで内容を確認することができるので�
 ## XMLスプレットシート形式から削除したい情報
 編集した人の名前や記録日時が記録される箇所がありますので、これを削除します。
 
-* <Author>
-* <LastAuthor>
-* <Created>
-* <LastSaved>
+* \<Author>
+* \<LastAuthor>
+* \<Created>
+* \<LastSaved>
 * ss:Author 属性(セルのコメントに付くようです)
 
 ## GitHubのために変形する
