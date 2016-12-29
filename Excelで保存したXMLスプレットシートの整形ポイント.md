@@ -29,10 +29,10 @@ ExcelでXML保存したファイルが別のcsvファイルの内容を参照し
 MiracleNikkiJp_items.csv!  
 となっているところを次のように変更します。  
 '[MiracleNikkiJp_items.csv]MiracleNikkiJp_items'!  
-この書き換えに伴い、<SupBook> の情報は不要となりますので <SupBook> も丸ごと削除します。
+この書き換えに伴い、\<SupBook> の情報は不要となりますので \<SupBook> も丸ごと削除します。
 
 ## 自動編集スクリプト
 これらの編集を毎度手作業で実施すると、失敗することも考えられますので、
 wscriptで記述したスクリプトを用意しました。
   
-* MiracleNikkiJp_chart.xmlの整形.vbs
+* MiracleNikkiJp_chart.xmlの整形.vbs [ファイル一覧はこちら](https://github.com/koala31/MiracleNikkiJp_chart)
