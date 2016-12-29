@@ -3,3 +3,4 @@
 ミラクルニキのコーデ試算表は、現在アルファ版です。このあとベータ版を経てリリースする見込みです。
 
 ## メモ置き場
+予定と進捗は[プロジェクト](https://github.com/koala31/MiracleNikkiJp_chart/projects/1)のページへ
