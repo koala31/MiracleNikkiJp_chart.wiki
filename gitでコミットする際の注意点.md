@@ -7,7 +7,7 @@ gitツールの設定をお願いします。
 例えばリポジトリのconfigファイルの[core]に、autocrlf = false を記述するなどの方法が使えると思います。
 
 ## 使用する文字コードと改行コードのまとめ
-* csv ファイル utf-8 CR+LF
-* xml ファイル utf-8 CR+LF
-* vbs ファイル shift_jis CR+LF
-* md ファイル utf-8 LF
+* csv ファイル utf-8(BOM付き) CR+LF
+* xml ファイル utf-8(BOM付き) CR+LF
+* vbs ファイル shift_jis(BOMなし) CR+LF
+* md ファイル utf-8(BOMなし) LF
