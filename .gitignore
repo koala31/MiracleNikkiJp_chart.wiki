@@ -1,0 +1,10 @@
+# md viewer work file
+*.md.html
+
+# .gitignore itself
+# .gitignore
+
+# others
+# .*project
+# .settings
+wiki\
