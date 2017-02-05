@@ -11,4 +11,4 @@
 予定と進捗は[プロジェクト](https://github.com/koala31/MiracleNikkiJp_chart/projects/1)のページへ
 
 ユースケース図を貼っておきます。  
-![ユースケース図](images/Model_RootElement_UseCase_Diagram.PNG)
+![ユースケース図](images/Model_RootElement_UseCase_Diagram.png)
