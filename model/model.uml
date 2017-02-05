@@ -1,2 +1,80 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_DcuJIOoeEeaXT-1f4brhNA" name="RootElement"/>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_DcuJIOoeEeaXT-1f4brhNA" name="RootElement">
+  <packagedElement xmi:type="uml:Package" xmi:id="__AybYOsEEeawNa5hkF0Rkg" name="MiracleNikkiJp_chart" URI="">
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_KhKcYOsHEeawNa5hkF0Rkg" name="セットアップ"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_2LUAIOtfEea4z5vM1oj6ag" name="コーデ試算"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_A_CocOtgEea4z5vM1oj6ag" name="試算表アップデート"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_KoAt0OtgEea4z5vM1oj6ag" name="アイテム追加・変更"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_NAEKUOtgEea4z5vM1oj6ag" name="試算表変更"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_xR-dMOtgEea4z5vM1oj6ag" name="アイテムアップデート"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_1zfgkOtgEea4z5vM1oj6ag" name="バランスアップデート"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_J-TNAOthEea4z5vM1oj6ag" name="バランス変更"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_VjbdEOthEea4z5vM1oj6ag" name="一括アップデート">
+      <include xmi:type="uml:Include" xmi:id="_pMCwgOtjEea4z5vM1oj6ag" addition="_A_CocOtgEea4z5vM1oj6ag"/>
+      <include xmi:type="uml:Include" xmi:id="_qPApYOtjEea4z5vM1oj6ag" addition="_1zfgkOtgEea4z5vM1oj6ag"/>
+      <include xmi:type="uml:Include" xmi:id="_rJSgUOtjEea4z5vM1oj6ag" addition="_xR-dMOtgEea4z5vM1oj6ag"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_oLar4OthEea4z5vM1oj6ag" name="リリース"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_4aPD4OthEea4z5vM1oj6ag" name="アイテム情報シェア"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_8h1QMOsFEeawNa5hkF0Rkg" name="ユーザ"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_ADgnMOsGEeawNa5hkF0Rkg" name="開発者">
+    <generalization xmi:type="uml:Generalization" xmi:id="_q2304OsGEeawNa5hkF0Rkg" general="_8h1QMOsFEeawNa5hkF0Rkg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_NSaXMOtjEea4z5vM1oj6ag" memberEnd="_NSmkcOtjEea4z5vM1oj6ag _NSmkcetjEea4z5vM1oj6ag">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_NScMYOtjEea4z5vM1oj6ag" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_NSczcOtjEea4z5vM1oj6ag" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_NSmkcOtjEea4z5vM1oj6ag" name="セットアップ" type="_KhKcYOsHEeawNa5hkF0Rkg" association="_NSaXMOtjEea4z5vM1oj6ag"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_NSmkcetjEea4z5vM1oj6ag" name="ユーザ" type="_8h1QMOsFEeawNa5hkF0Rkg" association="_NSaXMOtjEea4z5vM1oj6ag"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_UbTFcOtjEea4z5vM1oj6ag" memberEnd="_UbTsgutjEea4z5vM1oj6ag _UbTsg-tjEea4z5vM1oj6ag">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UbTsgOtjEea4z5vM1oj6ag" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UbTsgetjEea4z5vM1oj6ag" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_UbTsgutjEea4z5vM1oj6ag" name="コーデ試算" type="_2LUAIOtfEea4z5vM1oj6ag" association="_UbTFcOtjEea4z5vM1oj6ag"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_UbTsg-tjEea4z5vM1oj6ag" name="ユーザ" type="_8h1QMOsFEeawNa5hkF0Rkg" association="_UbTFcOtjEea4z5vM1oj6ag"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_VTvwYOtjEea4z5vM1oj6ag" memberEnd="_VTw-gOtjEea4z5vM1oj6ag _VTw-getjEea4z5vM1oj6ag">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VTwXcOtjEea4z5vM1oj6ag" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VTwXcetjEea4z5vM1oj6ag" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_VTw-gOtjEea4z5vM1oj6ag" name="一括アップデート" type="_VjbdEOthEea4z5vM1oj6ag" association="_VTvwYOtjEea4z5vM1oj6ag"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_VTw-getjEea4z5vM1oj6ag" name="ユーザ" type="_8h1QMOsFEeawNa5hkF0Rkg" association="_VTvwYOtjEea4z5vM1oj6ag"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_WTJ-8OtjEea4z5vM1oj6ag" memberEnd="_WTKmAetjEea4z5vM1oj6ag _WTKmAutjEea4z5vM1oj6ag">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_WTJ-8etjEea4z5vM1oj6ag" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_WTKmAOtjEea4z5vM1oj6ag" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_WTKmAetjEea4z5vM1oj6ag" name="アイテム追加・変更" type="_KoAt0OtgEea4z5vM1oj6ag" association="_WTJ-8OtjEea4z5vM1oj6ag"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_WTKmAutjEea4z5vM1oj6ag" name="ユーザ" type="_8h1QMOsFEeawNa5hkF0Rkg" association="_WTJ-8OtjEea4z5vM1oj6ag"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_XRt48OtjEea4z5vM1oj6ag" memberEnd="_XRt48-tjEea4z5vM1oj6ag _XRugAOtjEea4z5vM1oj6ag">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_XRt48etjEea4z5vM1oj6ag" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_XRt48utjEea4z5vM1oj6ag" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_XRt48-tjEea4z5vM1oj6ag" name="アイテム情報シェア" type="_4aPD4OthEea4z5vM1oj6ag" association="_XRt48OtjEea4z5vM1oj6ag"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_XRugAOtjEea4z5vM1oj6ag" name="ユーザ" type="_8h1QMOsFEeawNa5hkF0Rkg" association="_XRt48OtjEea4z5vM1oj6ag"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Y48VcOtjEea4z5vM1oj6ag" memberEnd="_Y488getjEea4z5vM1oj6ag _Y488gutjEea4z5vM1oj6ag">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Y48VcetjEea4z5vM1oj6ag" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Y488gOtjEea4z5vM1oj6ag" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Y488getjEea4z5vM1oj6ag" name="バランス変更" type="_J-TNAOthEea4z5vM1oj6ag" association="_Y48VcOtjEea4z5vM1oj6ag"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Y488gutjEea4z5vM1oj6ag" name="開発者" type="_ADgnMOsGEeawNa5hkF0Rkg" association="_Y48VcOtjEea4z5vM1oj6ag"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ZyTmYOtjEea4z5vM1oj6ag" memberEnd="_ZyUNcutjEea4z5vM1oj6ag _ZyU0gOtjEea4z5vM1oj6ag">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZyUNcOtjEea4z5vM1oj6ag" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ZyUNcetjEea4z5vM1oj6ag" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ZyUNcutjEea4z5vM1oj6ag" name="試算表変更" type="_NAEKUOtgEea4z5vM1oj6ag" association="_ZyTmYOtjEea4z5vM1oj6ag"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ZyU0gOtjEea4z5vM1oj6ag" name="開発者" type="_ADgnMOsGEeawNa5hkF0Rkg" association="_ZyTmYOtjEea4z5vM1oj6ag"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_b6gB8OtjEea4z5vM1oj6ag" memberEnd="_b6gpAutjEea4z5vM1oj6ag _b6gpA-tjEea4z5vM1oj6ag">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_b6gpAOtjEea4z5vM1oj6ag" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_b6gpAetjEea4z5vM1oj6ag" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_b6gpAutjEea4z5vM1oj6ag" name="リリース" type="_oLar4OthEea4z5vM1oj6ag" association="_b6gB8OtjEea4z5vM1oj6ag"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_b6gpA-tjEea4z5vM1oj6ag" name="開発者" type="_ADgnMOsGEeawNa5hkF0Rkg" association="_b6gB8OtjEea4z5vM1oj6ag"/>
+  </packagedElement>
+</uml:Model>
