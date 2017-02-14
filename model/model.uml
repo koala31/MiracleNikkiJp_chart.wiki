@@ -1,7 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_DcuJIOoeEeaXT-1f4brhNA" name="RootElement">
   <packagedElement xmi:type="uml:Package" xmi:id="__AybYOsEEeawNa5hkF0Rkg" name="MiracleNikkiJp_chart" URI="">
-    <packagedElement xmi:type="uml:UseCase" xmi:id="_KhKcYOsHEeawNa5hkF0Rkg" name="セットアップ">
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_KhKcYOsHEeawNa5hkF0Rkg" name="セットアップ" classifierBehavior="_-MT1kPLHEeax4Phzyd-w1w">
+      <ownedBehavior xmi:type="uml:Activity" xmi:id="_-MT1kPLHEeax4Phzyd-w1w" name="セットアップ" node="_QyZm8PLIEeax4Phzyd-w1w _2CgncPLIEeax4Phzyd-w1w _5v77cPLIEeax4Phzyd-w1w _GhLZUPLJEeax4Phzyd-w1w _amWX0PLJEeax4Phzyd-w1w _xiFTwPLJEeax4Phzyd-w1w __NDO8PLJEeax4Phzyd-w1w _8CWioPLLEea6VMCg4kJDGw _EsMGQPLMEea6VMCg4kJDGw _1FEyAPLMEea6VMCg4kJDGw _Gpz0EPLNEea6VMCg4kJDGw _QHsDwPLNEea6VMCg4kJDGw _ZtwmIPLNEea6VMCg4kJDGw _deWJkPLSEea6VMCg4kJDGw _5SatcPLSEea6VMCg4kJDGw _SVZpwPLTEea6VMCg4kJDGw _c0T4oPLTEea6VMCg4kJDGw _U11JsPLUEea6VMCg4kJDGw _aVpoYPLUEea6VMCg4kJDGw _1B5zIPLVEea6VMCg4kJDGw _y7MdIPMIEea6bqZOUvqYcA _UbNQIPMJEea6bqZOUvqYcA _rOGJwPNkEeaJR5jmRd3qcA _t85SUPNkEeaJR5jmRd3qcA _DSy8EPNpEeaJR5jmRd3qcA _CY0KoPNqEeaJR5jmRd3qcA _dLeNcPNtEeaJR5jmRd3qcA _-tB4kPNtEeaJR5jmRd3qcA _Ot7JUPNuEeaJR5jmRd3qcA _XfdQYPNuEeaJR5jmRd3qcA _oaqiYPNwEeaJR5jmRd3qcA" group="_8rUuQPNnEeaJR5jmRd3qcA">
+        <edge xmi:type="uml:ObjectFlow" xmi:id="_ljYQoPLKEea6VMCg4kJDGw" target="_amWX0PLJEeax4Phzyd-w1w" source="_GhLZUPLJEeax4Phzyd-w1w">
+          <weight xmi:type="uml:LiteralInteger" xmi:id="_ljxSMfLKEea6VMCg4kJDGw" value="1"/>
+        </edge>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_pGzUEPLKEea6VMCg4kJDGw" target="_xiFTwPLJEeax4Phzyd-w1w" source="_amWX0PLJEeax4Phzyd-w1w"/>
+        <edge xmi:type="uml:ObjectFlow" xmi:id="_2OrwUPLKEea6VMCg4kJDGw" target="__NDO8PLJEeax4Phzyd-w1w" source="_xiFTwPLJEeax4Phzyd-w1w">
+          <weight xmi:type="uml:LiteralInteger" xmi:id="_2OzsIfLKEea6VMCg4kJDGw" value="1"/>
+        </edge>
+        <edge xmi:type="uml:ObjectFlow" xmi:id="_Ai9AAPLMEea6VMCg4kJDGw" target="_8CWioPLLEea6VMCg4kJDGw" source="_2CgncPLIEeax4Phzyd-w1w">
+          <guard xmi:type="uml:Expression" xmi:id="_sRgt0PLQEea6VMCg4kJDGw" symbol="Nothing"/>
+        </edge>
+        <edge xmi:type="uml:ObjectFlow" xmi:id="_do40YPLMEea6VMCg4kJDGw" target="_1FEyAPLMEea6VMCg4kJDGw" source="_QyZm8PLIEeax4Phzyd-w1w">
+          <weight xmi:type="uml:LiteralInteger" xmi:id="_dpHd4fLMEea6VMCg4kJDGw" value="1"/>
+        </edge>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_MWWgIPLNEea6VMCg4kJDGw" target="_UbNQIPMJEea6bqZOUvqYcA" source="_-tB4kPNtEeaJR5jmRd3qcA">
+          <guard xmi:type="uml:LiteralBoolean" xmi:id="_DqTOYPNvEeaJR5jmRd3qcA" value="true"/>
+        </edge>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_iyy4APLNEea6VMCg4kJDGw" target="_QHsDwPLNEea6VMCg4kJDGw" source="_Gpz0EPLNEea6VMCg4kJDGw"/>
+        <edge xmi:type="uml:ObjectFlow" xmi:id="_j8RBgPLNEea6VMCg4kJDGw" target="_ZtwmIPLNEea6VMCg4kJDGw" source="_QHsDwPLNEea6VMCg4kJDGw">
+          <weight xmi:type="uml:LiteralInteger" xmi:id="_j8g5IfLNEea6VMCg4kJDGw" value="1"/>
+        </edge>
+        <edge xmi:type="uml:ObjectFlow" xmi:id="_V_WlQPLOEea6VMCg4kJDGw" target="_8CWioPLLEea6VMCg4kJDGw" source="_QyZm8PLIEeax4Phzyd-w1w">
+          <guard xmi:type="uml:Expression" xmi:id="_NtejwPLQEea6VMCg4kJDGw" symbol="Nothing"/>
+        </edge>
+        <edge xmi:type="uml:ObjectFlow" xmi:id="_ReE9APLPEea6VMCg4kJDGw" target="_DSy8EPNpEeaJR5jmRd3qcA" source="_GhLZUPLJEeax4Phzyd-w1w">
+          <guard xmi:type="uml:Expression" xmi:id="_TMkCoPLQEea6VMCg4kJDGw" symbol="Nothing"/>
+        </edge>
+        <edge xmi:type="uml:ObjectFlow" xmi:id="_UhCiQPLQEea6VMCg4kJDGw" target="_8CWioPLLEea6VMCg4kJDGw" source="_5v77cPLIEeax4Phzyd-w1w">
+          <guard xmi:type="uml:Expression" xmi:id="_eItnIPLQEea6VMCg4kJDGw" symbol="Nothing"/>
+        </edge>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_VUUZUPLQEea6VMCg4kJDGw" target="_EsMGQPLMEea6VMCg4kJDGw" source="_8CWioPLLEea6VMCg4kJDGw"/>
+        <edge xmi:type="uml:ObjectFlow" xmi:id="_gvkpwPLSEea6VMCg4kJDGw" target="_U11JsPLUEea6VMCg4kJDGw" source="_5v77cPLIEeax4Phzyd-w1w">
+          <weight xmi:type="uml:LiteralInteger" xmi:id="_gv1vgfLSEea6VMCg4kJDGw" value="1"/>
+        </edge>
+        <edge xmi:type="uml:ObjectFlow" xmi:id="_jMk3sPLSEea6VMCg4kJDGw" target="_aVpoYPLUEea6VMCg4kJDGw" source="_2CgncPLIEeax4Phzyd-w1w">
+          <weight xmi:type="uml:LiteralInteger" xmi:id="_jM2kgfLSEea6VMCg4kJDGw" value="1"/>
+        </edge>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_HjzvcPLTEea6VMCg4kJDGw" target="_1FEyAPLMEea6VMCg4kJDGw" source="_5SatcPLSEea6VMCg4kJDGw"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_pEQnUPLTEea6VMCg4kJDGw" target="_5SatcPLSEea6VMCg4kJDGw" source="_1B5zIPLVEea6VMCg4kJDGw"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_P23f4PLVEea6VMCg4kJDGw" target="_deWJkPLSEea6VMCg4kJDGw" source="_U11JsPLUEea6VMCg4kJDGw"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_RKLh4PLVEea6VMCg4kJDGw" target="_deWJkPLSEea6VMCg4kJDGw" source="_aVpoYPLUEea6VMCg4kJDGw"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_v7FqUPLVEea6VMCg4kJDGw" target="_oaqiYPNwEeaJR5jmRd3qcA" source="_deWJkPLSEea6VMCg4kJDGw"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_4vuvwPLVEea6VMCg4kJDGw" target="_1B5zIPLVEea6VMCg4kJDGw" source="_c0T4oPLTEea6VMCg4kJDGw"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_R1hIcPLWEea6VMCg4kJDGw" target="_c0T4oPLTEea6VMCg4kJDGw" source="_SVZpwPLTEea6VMCg4kJDGw"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_WGmjIPLWEea6VMCg4kJDGw" target="_5SatcPLSEea6VMCg4kJDGw" source="_oaqiYPNwEeaJR5jmRd3qcA">
+          <guard xmi:type="uml:LiteralBoolean" xmi:id="_Q0yn0PNxEeaJR5jmRd3qcA"/>
+        </edge>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_2_eK4PMIEea6bqZOUvqYcA" target="_y7MdIPMIEea6bqZOUvqYcA" source="_c0T4oPLTEea6VMCg4kJDGw">
+          <weight xmi:type="uml:LiteralInteger" xmi:id="_hhgHoPNvEeaJR5jmRd3qcA" value="1"/>
+        </edge>
+        <edge xmi:type="uml:ObjectFlow" xmi:id="_XplQoPMJEea6bqZOUvqYcA" target="_UbNQIPMJEea6bqZOUvqYcA" source="_y7MdIPMIEea6bqZOUvqYcA">
+          <weight xmi:type="uml:LiteralInteger" xmi:id="_XqIDMPMJEea6bqZOUvqYcA" value="1"/>
+        </edge>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_qlzqEPMJEea6bqZOUvqYcA" target="_XfdQYPNuEeaJR5jmRd3qcA" source="_UbNQIPMJEea6bqZOUvqYcA"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_E5PgAPNqEeaJR5jmRd3qcA" target="_CY0KoPNqEeaJR5jmRd3qcA" source="_DSy8EPNpEeaJR5jmRd3qcA"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_fftg8PNtEeaJR5jmRd3qcA" target="_dLeNcPNtEeaJR5jmRd3qcA" source="_EsMGQPLMEea6VMCg4kJDGw"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_Ur1SMPNuEeaJR5jmRd3qcA" target="_Ot7JUPNuEeaJR5jmRd3qcA" source="_-tB4kPNtEeaJR5jmRd3qcA">
+          <guard xmi:type="uml:LiteralBoolean" xmi:id="_HZ2pUPNvEeaJR5jmRd3qcA"/>
+        </edge>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_v1GlkPNuEeaJR5jmRd3qcA" target="_XfdQYPNuEeaJR5jmRd3qcA" source="_Ot7JUPNuEeaJR5jmRd3qcA"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_xueiAPNuEeaJR5jmRd3qcA" target="_Gpz0EPLNEea6VMCg4kJDGw" source="_XfdQYPNuEeaJR5jmRd3qcA"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_1NaHAPNuEeaJR5jmRd3qcA" target="_-tB4kPNtEeaJR5jmRd3qcA" source="_1FEyAPLMEea6VMCg4kJDGw"/>
+        <edge xmi:type="uml:ControlFlow" xmi:id="_GfpY8PNxEeaJR5jmRd3qcA" target="_SVZpwPLTEea6VMCg4kJDGw" source="_oaqiYPNwEeaJR5jmRd3qcA">
+          <guard xmi:type="uml:LiteralBoolean" xmi:id="_JVj2IPNxEeaJR5jmRd3qcA" value="true"/>
+        </edge>
+        <group xmi:type="uml:ActivityPartition" xmi:id="_8rUuQPNnEeaJR5jmRd3qcA" name="Setup.vbs" node="_amWX0PLJEeax4Phzyd-w1w _DSy8EPNpEeaJR5jmRd3qcA _xiFTwPLJEeax4Phzyd-w1w _CY0KoPNqEeaJR5jmRd3qcA"/>
+        <node xmi:type="uml:ActivityParameterNode" xmi:id="_QyZm8PLIEeax4Phzyd-w1w" name="試算表.xml" outgoing="_do40YPLMEea6VMCg4kJDGw _V_WlQPLOEea6VMCg4kJDGw">
+          <upperBound xmi:type="uml:LiteralInteger" xmi:id="_Qy4vIPLIEeax4Phzyd-w1w" value="1"/>
+        </node>
+        <node xmi:type="uml:ActivityParameterNode" xmi:id="_2CgncPLIEeax4Phzyd-w1w" name="バランス.csv" outgoing="_Ai9AAPLMEea6VMCg4kJDGw _jMk3sPLSEea6VMCg4kJDGw">
+          <upperBound xmi:type="uml:LiteralInteger" xmi:id="_2ChOgPLIEeax4Phzyd-w1w" value="1"/>
+        </node>
+        <node xmi:type="uml:ActivityParameterNode" xmi:id="_5v77cPLIEeax4Phzyd-w1w" name="アイテム表.csv" outgoing="_UhCiQPLQEea6VMCg4kJDGw _gvkpwPLSEea6VMCg4kJDGw">
+          <upperBound xmi:type="uml:LiteralInteger" xmi:id="_5v8igPLIEeax4Phzyd-w1w" value="1"/>
+        </node>
+        <node xmi:type="uml:ActivityParameterNode" xmi:id="_GhLZUPLJEeax4Phzyd-w1w" name="スクリプト.utf8" outgoing="_ljYQoPLKEea6VMCg4kJDGw _ReE9APLPEea6VMCg4kJDGw">
+          <upperBound xmi:type="uml:LiteralInteger" xmi:id="_GhMAYPLJEeax4Phzyd-w1w" value="1"/>
+        </node>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_amWX0PLJEeax4Phzyd-w1w" name="utf8 to shift_jis" incoming="_ljYQoPLKEea6VMCg4kJDGw" outgoing="_pGzUEPLKEea6VMCg4kJDGw" inPartition="_8rUuQPNnEeaJR5jmRd3qcA"/>
+        <node xmi:type="uml:DataStoreNode" xmi:id="_xiFTwPLJEeax4Phzyd-w1w" name="スクリプト.vbs" incoming="_pGzUEPLKEea6VMCg4kJDGw" outgoing="_2OrwUPLKEea6VMCg4kJDGw" inPartition="_8rUuQPNnEeaJR5jmRd3qcA">
+          <upperBound xmi:type="uml:LiteralInteger" xmi:id="_xiGh4PLJEeax4Phzyd-w1w" value="1"/>
+        </node>
+        <node xmi:type="uml:ActivityParameterNode" xmi:id="__NDO8PLJEeax4Phzyd-w1w" name="スクリプト.vbs" incoming="_2OrwUPLKEea6VMCg4kJDGw">
+          <upperBound xmi:type="uml:LiteralInteger" xmi:id="__ND2APLJEeax4Phzyd-w1w" value="1"/>
+        </node>
+        <node xmi:type="uml:MergeNode" xmi:id="_8CWioPLLEea6VMCg4kJDGw" incoming="_Ai9AAPLMEea6VMCg4kJDGw _V_WlQPLOEea6VMCg4kJDGw _UhCiQPLQEea6VMCg4kJDGw" outgoing="_VUUZUPLQEea6VMCg4kJDGw"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_EsMGQPLMEea6VMCg4kJDGw" name="エラー表示" incoming="_VUUZUPLQEea6VMCg4kJDGw" outgoing="_fftg8PNtEeaJR5jmRd3qcA"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_1FEyAPLMEea6VMCg4kJDGw" name="試算表.xmlを開く" incoming="_HjzvcPLTEea6VMCg4kJDGw _do40YPLMEea6VMCg4kJDGw" outgoing="_1NaHAPNuEeaJR5jmRd3qcA"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_Gpz0EPLNEea6VMCg4kJDGw" name="試算表をxlsxで保存" incoming="_xueiAPNuEeaJR5jmRd3qcA" outgoing="_iyy4APLNEea6VMCg4kJDGw"/>
+        <node xmi:type="uml:DataStoreNode" xmi:id="_QHsDwPLNEea6VMCg4kJDGw" name="試算表.xlsx" incoming="_iyy4APLNEea6VMCg4kJDGw" outgoing="_j8RBgPLNEea6VMCg4kJDGw">
+          <upperBound xmi:type="uml:LiteralInteger" xmi:id="_QHtR4PLNEea6VMCg4kJDGw" value="1"/>
+        </node>
+        <node xmi:type="uml:ActivityParameterNode" xmi:id="_ZtwmIPLNEea6VMCg4kJDGw" name="試算表.xlsx" incoming="_j8RBgPLNEea6VMCg4kJDGw">
+          <upperBound xmi:type="uml:LiteralInteger" xmi:id="_ZtxNMPLNEea6VMCg4kJDGw" value="1"/>
+        </node>
+        <node xmi:type="uml:JoinNode" xmi:id="_deWJkPLSEea6VMCg4kJDGw" incoming="_P23f4PLVEea6VMCg4kJDGw _RKLh4PLVEea6VMCg4kJDGw" outgoing="_v7FqUPLVEea6VMCg4kJDGw"/>
+        <node xmi:type="uml:MergeNode" xmi:id="_5SatcPLSEea6VMCg4kJDGw" incoming="_pEQnUPLTEea6VMCg4kJDGw _WGmjIPLWEea6VMCg4kJDGw" outgoing="_HjzvcPLTEea6VMCg4kJDGw"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_SVZpwPLTEea6VMCg4kJDGw" name="試算表.xlsxを開く" incoming="_GfpY8PNxEeaJR5jmRd3qcA" outgoing="_R1hIcPLWEea6VMCg4kJDGw"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_c0T4oPLTEea6VMCg4kJDGw" name="アイテム所有情報バックアップ" incoming="_R1hIcPLWEea6VMCg4kJDGw" outgoing="_4vuvwPLVEea6VMCg4kJDGw _2_eK4PMIEea6bqZOUvqYcA"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_U11JsPLUEea6VMCg4kJDGw" name="アイテム表.csvを開く" incoming="_gvkpwPLSEea6VMCg4kJDGw" outgoing="_P23f4PLVEea6VMCg4kJDGw"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_aVpoYPLUEea6VMCg4kJDGw" name="バランス.csvを開く" incoming="_jMk3sPLSEea6VMCg4kJDGw" outgoing="_RKLh4PLVEea6VMCg4kJDGw"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_1B5zIPLVEea6VMCg4kJDGw" name="試算表.xlsxを閉じる" incoming="_4vuvwPLVEea6VMCg4kJDGw" outgoing="_pEQnUPLTEea6VMCg4kJDGw"/>
+        <node xmi:type="uml:DataStoreNode" xmi:id="_y7MdIPMIEea6bqZOUvqYcA" name="アイテム所有情報.csv" incoming="_2_eK4PMIEea6bqZOUvqYcA" outgoing="_XplQoPMJEea6bqZOUvqYcA">
+          <upperBound xmi:type="uml:LiteralInteger" xmi:id="_y7Tx4PMIEea6bqZOUvqYcA" value="1"/>
+        </node>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_UbNQIPMJEea6bqZOUvqYcA" name="アイテム所有情報リストア" incoming="_XplQoPMJEea6bqZOUvqYcA _MWWgIPLNEea6VMCg4kJDGw" outgoing="_qlzqEPMJEea6bqZOUvqYcA"/>
+        <node xmi:type="uml:CallBehaviorAction" xmi:id="_rOGJwPNkEeaJR5jmRd3qcA" name="CallBehaviorAction1"/>
+        <node xmi:type="uml:CallBehaviorAction" xmi:id="_t85SUPNkEeaJR5jmRd3qcA" name="CallBehaviorAction2"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_DSy8EPNpEeaJR5jmRd3qcA" name="エラー表示" incoming="_ReE9APLPEea6VMCg4kJDGw" outgoing="_E5PgAPNqEeaJR5jmRd3qcA" inPartition="_8rUuQPNnEeaJR5jmRd3qcA"/>
+        <node xmi:type="uml:FlowFinalNode" xmi:id="_CY0KoPNqEeaJR5jmRd3qcA" name="FlowFinal" incoming="_E5PgAPNqEeaJR5jmRd3qcA" inPartition="_8rUuQPNnEeaJR5jmRd3qcA"/>
+        <node xmi:type="uml:ActivityFinalNode" xmi:id="_dLeNcPNtEeaJR5jmRd3qcA" name="ActivityFinal" incoming="_fftg8PNtEeaJR5jmRd3qcA"/>
+        <node xmi:type="uml:DecisionNode" xmi:id="_-tB4kPNtEeaJR5jmRd3qcA" name="アイテム所有情報.csvがある" incoming="_1NaHAPNuEeaJR5jmRd3qcA" outgoing="_MWWgIPLNEea6VMCg4kJDGw _Ur1SMPNuEeaJR5jmRd3qcA"/>
+        <node xmi:type="uml:OpaqueAction" xmi:id="_Ot7JUPNuEeaJR5jmRd3qcA" name="アイテム所有情報プリセット" incoming="_Ur1SMPNuEeaJR5jmRd3qcA" outgoing="_v1GlkPNuEeaJR5jmRd3qcA"/>
+        <node xmi:type="uml:MergeNode" xmi:id="_XfdQYPNuEeaJR5jmRd3qcA" incoming="_qlzqEPMJEea6bqZOUvqYcA _v1GlkPNuEeaJR5jmRd3qcA" outgoing="_xueiAPNuEeaJR5jmRd3qcA"/>
+        <node xmi:type="uml:DecisionNode" xmi:id="_oaqiYPNwEeaJR5jmRd3qcA" name="試算表.xlsxがある" incoming="_v7FqUPLVEea6VMCg4kJDGw" outgoing="_GfpY8PNxEeaJR5jmRd3qcA _WGmjIPLWEea6VMCg4kJDGw"/>
+      </ownedBehavior>
       <include xmi:type="uml:Include" xmi:id="_NSRaAPLGEeax4Phzyd-w1w" addition="_BwHicOuUEea2Qf-D5krB3A"/>
       <include xmi:type="uml:Include" xmi:id="_WA5XAPLGEeax4Phzyd-w1w" addition="_GETUcOuUEea2Qf-D5krB3A"/>
     </packagedElement>
