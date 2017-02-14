@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_DcuJIOoeEeaXT-1f4brhNA" name="RootElement">
   <packagedElement xmi:type="uml:Package" xmi:id="__AybYOsEEeawNa5hkF0Rkg" name="MiracleNikkiJp_chart" URI="">
-    <packagedElement xmi:type="uml:UseCase" xmi:id="_KhKcYOsHEeawNa5hkF0Rkg" name="セットアップ"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_KhKcYOsHEeawNa5hkF0Rkg" name="セットアップ">
+      <include xmi:type="uml:Include" xmi:id="_NSRaAPLGEeax4Phzyd-w1w" addition="_BwHicOuUEea2Qf-D5krB3A"/>
+      <include xmi:type="uml:Include" xmi:id="_WA5XAPLGEeax4Phzyd-w1w" addition="_GETUcOuUEea2Qf-D5krB3A"/>
+    </packagedElement>
     <packagedElement xmi:type="uml:UseCase" xmi:id="_2LUAIOtfEea4z5vM1oj6ag" name="コーデ試算">
       <include xmi:type="uml:Include" xmi:id="_vemIUOuSEea2Qf-D5krB3A" addition="_rTGYQOuSEea2Qf-D5krB3A"/>
     </packagedElement>
