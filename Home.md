@@ -12,4 +12,4 @@
 
 設計内容については、[スクリプト設計](スクリプト設計)のページへ  
 beta1バージョンで予定している機能のユースケース図を貼っておきます。  
-![ユースケース図](https://github.com/koala31/MiracleNikkiJp_chart/wiki/images/Model_RootElement_UseCase_beta1.png)
+![ユースケース図](https://github.com/koala31/MiracleNikkiJp_chart/wiki/images/Model_RootElement_UseCase_beta1.PNG)
