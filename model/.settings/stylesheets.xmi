@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="ASCII"?>
+<css:EmbeddedStyleSheet xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:css="http://www.eclipse.org/papyrus/infra/gmfdiag/css" label="saiStyle" content="* {&#xD;&#xA;    fillColor: #FFF4F7;&#xD;&#xA;    fontColor: #5B2A09;&#xD;&#xA;    lineColor: #FF4173;&#xD;&#xA;    gradient: none;&#xD;&#xA;}"/>
