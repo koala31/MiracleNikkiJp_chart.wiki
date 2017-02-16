@@ -203,6 +203,15 @@
     <packagedElement xmi:type="uml:Dependency" xmi:id="_GkMtwOuaEea2Qf-D5krB3A" client="_1zfgkOtgEea4z5vM1oj6ag" supplier="_8StXMOuWEea2Qf-D5krB3A"/>
     <packagedElement xmi:type="uml:Usage" xmi:id="_HJ8NMOucEea2Qf-D5krB3A" client="_2LUAIOtfEea4z5vM1oj6ag" supplier="_xR-dMOtgEea4z5vM1oj6ag"/>
     <packagedElement xmi:type="uml:Usage" xmi:id="_jx99kOucEea2Qf-D5krB3A" client="_xR-dMOtgEea4z5vM1oj6ag" supplier="_4aPD4OthEea4z5vM1oj6ag"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_hoMtAPRVEeaappq_EqaKWA" name="MiracleNikkiJp_chart.xlsx">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_XwUdYPRfEeaappq_EqaKWA" name="アイテム情報参照" type="_-vpAcPRZEeaappq_EqaKWA" aggregation="composite"/>
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_1oAQEPRlEeaappq_EqaKWA" name="UI" aggregation="composite"/>
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_7s78EPRnEeaappq_EqaKWA" name="バランス参照" type="_-vpAcPRZEeaappq_EqaKWA" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_kYJxgPRoEeaappq_EqaKWA" name="MiracleNikkiJp_balance.csv">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_rYp_0PRoEeaappq_EqaKWA" name="バランス" type="_-vpAcPRZEeaappq_EqaKWA" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_vvbLwPRoEeaappq_EqaKWA" client="_7s78EPRnEeaappq_EqaKWA" supplier="_rYp_0PRoEeaappq_EqaKWA"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Actor" xmi:id="_8h1QMOsFEeawNa5hkF0Rkg" name="ユーザ"/>
   <packagedElement xmi:type="uml:Actor" xmi:id="_ADgnMOsGEeawNa5hkF0Rkg" name="開発者">
@@ -253,6 +262,9 @@
   <packagedElement xmi:type="uml:Package" xmi:id="_CE0SAOuSEea2Qf-D5krB3A" name="MiracleNikkiJp_items">
     <packagedElement xmi:type="uml:UseCase" xmi:id="_R31e0OuSEea2Qf-D5krB3A" name="アイテム追加・変更"/>
     <packagedElement xmi:type="uml:UseCase" xmi:id="_rTGYQOuSEea2Qf-D5krB3A" name="アイテム情報参照"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_Dn8wAPRWEeaappq_EqaKWA" name="MiracleNikkiJp_items.xlsx">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_Y2z6cPRWEeaappq_EqaKWA" name="アイテム情報" type="_-vpAcPRZEeaappq_EqaKWA" aggregation="composite"/>
+    </packagedElement>
   </packagedElement>
   <packagedElement xmi:type="uml:Association" xmi:id="_fM_iEOuSEea2Qf-D5krB3A" memberEnd="_fNB-UOuSEea2Qf-D5krB3A _fNClYOuSEea2Qf-D5krB3A">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_fNAwMOuSEea2Qf-D5krB3A" source="org.eclipse.papyrus">
@@ -285,4 +297,12 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_emW-4eudEea2Qf-D5krB3A" name="ユーザ" type="_8h1QMOsFEeawNa5hkF0Rkg" association="_emWX0OudEea2Qf-D5krB3A"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Dependency" xmi:id="_onMGcOukEeaTlJgY84qB-w" client="__wfd8OucEea2Qf-D5krB3A" supplier="_4aPD4OthEea4z5vM1oj6ag"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_-vpAcPRZEeaappq_EqaKWA" name="COM Excel.Worksheet">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Zq0wUPRhEeaappq_EqaKWA" name="Range">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ioufcPRhEeaappq_EqaKWA" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_io4QcPRhEeaappq_EqaKWA" value="*"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_TRkksPRgEeaappq_EqaKWA" client="_XwUdYPRfEeaappq_EqaKWA" supplier="_-vpAcPRZEeaappq_EqaKWA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_c7ongPRmEeaappq_EqaKWA" client="_XwUdYPRfEeaappq_EqaKWA" supplier="_DcuJIOoeEeaXT-1f4brhNA"/>
 </uml:Model>
