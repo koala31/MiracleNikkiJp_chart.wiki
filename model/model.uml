@@ -212,6 +212,11 @@
       <ownedAttribute xmi:type="uml:Port" xmi:id="_rYp_0PRoEeaappq_EqaKWA" name="バランス" type="_-vpAcPRZEeaappq_EqaKWA" aggregation="composite"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Usage" xmi:id="_vvbLwPRoEeaappq_EqaKWA" client="_7s78EPRnEeaappq_EqaKWA" supplier="_rYp_0PRoEeaappq_EqaKWA"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_8GdvAPRqEeaappq_EqaKWA" name="MiracleNikkiJp_script.vbs">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_JgGpoPRrEeaappq_EqaKWA" name="処理要求" type="_kR7GUPRrEeaappq_EqaKWA" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_kR7GUPRrEeaappq_EqaKWA" name="コマンド"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_AD5YcPRsEeaappq_EqaKWA" client="_JgGpoPRrEeaappq_EqaKWA" supplier="_kR7GUPRrEeaappq_EqaKWA"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Actor" xmi:id="_8h1QMOsFEeawNa5hkF0Rkg" name="ユーザ"/>
   <packagedElement xmi:type="uml:Actor" xmi:id="_ADgnMOsGEeawNa5hkF0Rkg" name="開発者">
