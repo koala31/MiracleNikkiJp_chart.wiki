@@ -212,10 +212,43 @@
       <ownedAttribute xmi:type="uml:Port" xmi:id="_rYp_0PRoEeaappq_EqaKWA" name="バランス" type="_-vpAcPRZEeaappq_EqaKWA" aggregation="composite"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Usage" xmi:id="_vvbLwPRoEeaappq_EqaKWA" client="_7s78EPRnEeaappq_EqaKWA" supplier="_rYp_0PRoEeaappq_EqaKWA"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_8GdvAPRqEeaappq_EqaKWA" name="MiracleNikkiJp_script.vbs">
+    <packagedElement xmi:type="uml:Component" xmi:id="_8GdvAPRqEeaappq_EqaKWA" name="MiracleNikkiJp_script.vbs" classifierBehavior="_4xKUAPbDEeaPg87DEVXZpQ">
       <ownedAttribute xmi:type="uml:Port" xmi:id="_JgGpoPRrEeaappq_EqaKWA" name="処理要求" type="_kR7GUPRrEeaappq_EqaKWA" aggregation="composite"/>
+      <ownedBehavior xmi:type="uml:Activity" xmi:id="_4xKUAPbDEeaPg87DEVXZpQ" name="Activity1"/>
+      <ownedBehavior xmi:type="uml:Interaction" xmi:id="_GZqKAPbEEeaPg87DEVXZpQ" name="Interaction1"/>
       <packagedElement xmi:type="uml:Class" xmi:id="_mTlXgPaZEeaZrp-2BEdnyw" name="CGlobals">
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_WAZAYPaaEeaZrp-2BEdnyw" name="VersionString" visibility="public" isReadOnly="true"/>
+        <generalization xmi:type="uml:Generalization" xmi:id="_4i3EMPbBEeaPg87DEVXZpQ">
+          <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
+        </generalization>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_WAZAYPaaEeaZrp-2BEdnyw" name="Version" visibility="public" isReadOnly="true">
+          <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
+        <nestedClassifier xmi:type="uml:Enumeration" xmi:id="__Hs48Pa7EeaPg87DEVXZpQ" name="MsgBox関数の戻り値の定数">
+          <ownedComment xmi:type="uml:Comment" xmi:id="_yYe-4Pa8EeaPg87DEVXZpQ">
+            <body>スクリプトコード内で明示的な宣言が必要</body>
+          </ownedComment>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_GVmqEPa8EeaPg87DEVXZpQ" name="vbOK">
+            <specification xmi:type="uml:LiteralInteger" xmi:id="_GVmqEfa8EeaPg87DEVXZpQ"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_J-7hMPa8EeaPg87DEVXZpQ" name="vbCancel">
+            <specification xmi:type="uml:LiteralInteger" xmi:id="_J-7hMfa8EeaPg87DEVXZpQ" value="2"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_ikVJoPa8EeaPg87DEVXZpQ" name="vbAbort">
+            <specification xmi:type="uml:LiteralInteger" xmi:id="_ikVJofa8EeaPg87DEVXZpQ" value="3"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_k0bkAPa8EeaPg87DEVXZpQ" name="vbRetry">
+            <specification xmi:type="uml:LiteralInteger" xmi:id="_k0bkAfa8EeaPg87DEVXZpQ" value="4"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_m65hQPa8EeaPg87DEVXZpQ" name="vbIgnore">
+            <specification xmi:type="uml:LiteralInteger" xmi:id="_m65hQfa8EeaPg87DEVXZpQ" value="5"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_pOxoYPa8EeaPg87DEVXZpQ" name="vbYes">
+            <specification xmi:type="uml:LiteralInteger" xmi:id="_pOxoYfa8EeaPg87DEVXZpQ" value="6"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_r4rp4Pa8EeaPg87DEVXZpQ" name="vbNo">
+            <specification xmi:type="uml:LiteralInteger" xmi:id="_r4rp4fa8EeaPg87DEVXZpQ" value="7"/>
+          </ownedLiteral>
+        </nestedClassifier>
       </packagedElement>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_kR7GUPRrEeaappq_EqaKWA" name="コマンド"/>

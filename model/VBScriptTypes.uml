@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_RJ3HkPagEeaZrp-2BEdnyw" name="VBScriptTypes">
+  <packagedElement xmi:type="uml:Class" xmi:id="_XH5zUPagEeaZrp-2BEdnyw" name="Variant">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_ed5LoPavEeaPg87DEVXZpQ" name="IsArray" isStatic="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_njNKUPavEeaPg87DEVXZpQ" name="varname" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_s3fucPavEeaPg87DEVXZpQ" type="_ENxt0PavEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_yZk28PavEeaPg87DEVXZpQ" name="IsDate" isStatic="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_4YdQMPavEeaPg87DEVXZpQ" name="varname" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_6_2wQPavEeaPg87DEVXZpQ" type="_ENxt0PavEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_-vx-oPavEeaPg87DEVXZpQ" name="IsEmpty" isStatic="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_CYaSMPawEeaPg87DEVXZpQ" name="varname" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_ETyZwPawEeaPg87DEVXZpQ" type="_ENxt0PavEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_HUJzcPawEeaPg87DEVXZpQ" name="IsNull" isStatic="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_KH3RMPawEeaPg87DEVXZpQ" name="varname" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_L178kPawEeaPg87DEVXZpQ" type="_ENxt0PavEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_PdPacPawEeaPg87DEVXZpQ" name="IsNumeric" isStatic="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_UWqngPawEeaPg87DEVXZpQ" name="varname" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_WRvNEPawEeaPg87DEVXZpQ" type="_ENxt0PavEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_b8aQ4PawEeaPg87DEVXZpQ" name="IsObject" isStatic="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_f1PjoPawEeaPg87DEVXZpQ" name="varname" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_hSx4oPawEeaPg87DEVXZpQ" type="_ENxt0PavEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Ez5vIPauEeaPg87DEVXZpQ" name="TypeName" isStatic="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_XdKwUPauEeaPg87DEVXZpQ" name="varname" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_mOoZgPauEeaPg87DEVXZpQ" type="_qBs48PaiEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_sOG9wPawEeaPg87DEVXZpQ" name="VarType" isStatic="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_vamu8PawEeaPg87DEVXZpQ" name="varname" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_xrX3sPawEeaPg87DEVXZpQ" type="_MXHwUParEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_tWxZgPaxEeaPg87DEVXZpQ" name="Asc" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_txiikPa0EeaPg87DEVXZpQ">
+        <body>指定された文字列内の、最初の文字の ANSI コードまたはシフト JIS コードを返す変換関数</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_9JqqgPaxEeaPg87DEVXZpQ" name="string" type="_qBs48PaiEeaPg87DEVXZpQ"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_B5fPoPayEeaPg87DEVXZpQ" type="_e993APaoEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_J0YpoPayEeaPg87DEVXZpQ" name="AscB" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_xo7q4Pa0EeaPg87DEVXZpQ">
+        <body>最初の文字の文字コードではなく、最初のバイト データを返す</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_PD4NUPayEeaPg87DEVXZpQ" name="string" type="_qBs48PaiEeaPg87DEVXZpQ"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_SZZXoPayEeaPg87DEVXZpQ" type="_e993APaoEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_dLkgwPayEeaPg87DEVXZpQ" name="AscW" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_1ddFYPa0EeaPg87DEVXZpQ">
+        <body>最初の文字のUnicode (wide) 文字コードを返すので、Unicode から ANSI への変換を避けられる</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_nm3a8PayEeaPg87DEVXZpQ" name="string" type="_qBs48PaiEeaPg87DEVXZpQ"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_paQEIPayEeaPg87DEVXZpQ" type="_e993APaoEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_GkbKMPaxEeaPg87DEVXZpQ" name="CBool" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_4QE-APa0EeaPg87DEVXZpQ">
+        <body>変換関数</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_LObbMPaxEeaPg87DEVXZpQ" name="expression" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_NMiGoPaxEeaPg87DEVXZpQ" type="_ENxt0PavEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_R4mNIPaxEeaPg87DEVXZpQ" name="CByte" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_7KcS0PazEeaPg87DEVXZpQ">
+        <body>変換関数</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_MIzb8Pa1EeaPg87DEVXZpQ" name="expression" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_xDT_4Pa1EeaPg87DEVXZpQ" type="_JpzvIPajEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_fZiiQPa0EeaPg87DEVXZpQ" name="CCur" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_j_ZTEPa0EeaPg87DEVXZpQ">
+        <body>変換関数</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_PQkeIPa1EeaPg87DEVXZpQ" name="expression" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_z3v2YPa1EeaPg87DEVXZpQ" type="_Y4VVgPaoEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Wn84MPaxEeaPg87DEVXZpQ" name="CDate" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_6ECO8Pa0EeaPg87DEVXZpQ">
+        <body>変換関数</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_RMJaAPa1EeaPg87DEVXZpQ" name="expression" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_19ok0Pa1EeaPg87DEVXZpQ" type="_bB97gPaoEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_YmIcIPaxEeaPg87DEVXZpQ" name="CDbl" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_7OMU8Pa0EeaPg87DEVXZpQ">
+        <body>変換関数</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_RXRr8Pa1EeaPg87DEVXZpQ" name="expression" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_3oOeYPa1EeaPg87DEVXZpQ" type="_c7DkEPaoEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_abUcIPaxEeaPg87DEVXZpQ" name="Chr" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_7oJtEPa0EeaPg87DEVXZpQ">
+        <body>指定された ANSI コードまたはシフト JIS コードに対応する文字を返す</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_R1RPgPa1EeaPg87DEVXZpQ" name="charcode" type="_e993APaoEeaPg87DEVXZpQ"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_6i6G0Pa1EeaPg87DEVXZpQ" type="_qBs48PaiEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_M6TU4Pa2EeaPg87DEVXZpQ" name="ChrB" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_M6TU4fa2EeaPg87DEVXZpQ">
+        <body>指定された コードに対応する、文字ではなく、1 バイトを返す</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_M6TU4va2EeaPg87DEVXZpQ" name="charcode" type="_e993APaoEeaPg87DEVXZpQ"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_M6TU4_a2EeaPg87DEVXZpQ" type="_qBs48PaiEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_W8i14Pa2EeaPg87DEVXZpQ" name="ChrW" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_W8i14fa2EeaPg87DEVXZpQ">
+        <body>指定された コードに対応する、Unicode文字を返す</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_W8i14va2EeaPg87DEVXZpQ" name="charcode" type="_e993APaoEeaPg87DEVXZpQ"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_W8i14_a2EeaPg87DEVXZpQ" type="_qBs48PaiEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_cKjlIPaxEeaPg87DEVXZpQ" name="CInt" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_706WsPa0EeaPg87DEVXZpQ">
+        <body>変換関数</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_R_Q5APa1EeaPg87DEVXZpQ" name="expression" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_4EyCEPa2EeaPg87DEVXZpQ" type="_e993APaoEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_eTzwoPaxEeaPg87DEVXZpQ" name="CLng" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_8A8nkPa0EeaPg87DEVXZpQ">
+        <body>変換関数</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_SEhzgPa1EeaPg87DEVXZpQ" name="expression" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_6q8MAPa2EeaPg87DEVXZpQ" type="_g9iiEPaoEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_ii4ZIPaxEeaPg87DEVXZpQ" name="CSng" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_8JbOIPa0EeaPg87DEVXZpQ">
+        <body>変換関数</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_SJ8fAPa1EeaPg87DEVXZpQ" name="expression" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_9eeDkPa2EeaPg87DEVXZpQ" type="_lNSgAPaoEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_kQ6BMPaxEeaPg87DEVXZpQ" name="CStr" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_8Vbp0Pa0EeaPg87DEVXZpQ">
+        <body>変換関数</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_SOrOAPa1EeaPg87DEVXZpQ" name="expression" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="__PxCEPa2EeaPg87DEVXZpQ" type="_qBs48PaiEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_m4S6MPaxEeaPg87DEVXZpQ" name="Hex" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_8dZ6EPa0EeaPg87DEVXZpQ">
+        <body>指定された値を 16 進数で表した文字列で返す</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_STLTgPa1EeaPg87DEVXZpQ" name="number" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_fpvsAPa1EeaPg87DEVXZpQ" type="_qBs48PaiEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_pzHskPaxEeaPg87DEVXZpQ" name="Oct" isStatic="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_8kbIEPa0EeaPg87DEVXZpQ">
+        <body>指定された値を 8 進数で表した文字列で返す</body>
+      </ownedComment>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_p9ho8Pa1EeaPg87DEVXZpQ" name="number" type="_XH5zUPagEeaZrp-2BEdnyw"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_rV3U4Pa1EeaPg87DEVXZpQ" type="_qBs48PaiEeaPg87DEVXZpQ" direction="return"/>
+    </ownedOperation>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_Os_GYPapEeaPg87DEVXZpQ" name="Null"/>
+    <nestedClassifier xmi:type="uml:Enumeration" xmi:id="_ENxt0PavEeaPg87DEVXZpQ" name="Boolean">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_ZtBdoPavEeaPg87DEVXZpQ" annotatedElement="_ENxt0PavEeaPg87DEVXZpQ">
+        <body>ブール型 (Boolean)</body>
+      </ownedComment>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_IZSE8PavEeaPg87DEVXZpQ" name="True">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_PbGh4PavEeaPg87DEVXZpQ" annotatedElement="_IZSE8PavEeaPg87DEVXZpQ">
+          <body>真</body>
+        </ownedComment>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_JbGHQPavEeaPg87DEVXZpQ" name="False">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_RdIrEPavEeaPg87DEVXZpQ" annotatedElement="_JbGHQPavEeaPg87DEVXZpQ">
+          <body>偽</body>
+        </ownedComment>
+      </ownedLiteral>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_JpzvIPajEeaPg87DEVXZpQ" name="Byte"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_e993APaoEeaPg87DEVXZpQ" name="Integer"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_Y4VVgPaoEeaPg87DEVXZpQ" name="Currency"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_g9iiEPaoEeaPg87DEVXZpQ" name="Long"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_lNSgAPaoEeaPg87DEVXZpQ" name="Single"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_c7DkEPaoEeaPg87DEVXZpQ" name="Double"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_bB97gPaoEeaPg87DEVXZpQ" name="Date"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_qBs48PaiEeaPg87DEVXZpQ" name="String"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_u4wqUPapEeaPg87DEVXZpQ" name="Object"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_xDPk4PapEeaPg87DEVXZpQ" name="Error"/>
+    <nestedClassifier xmi:type="uml:Enumeration" xmi:id="_MXHwUParEeaPg87DEVXZpQ" name="VariantType">
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_QKCoUParEeaPg87DEVXZpQ" name="vbEmpty">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_ojcxQPatEeaPg87DEVXZpQ" annotatedElement="_QKCoUParEeaPg87DEVXZpQ">
+          <body>Empty 値 (未初期化)</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_VmDlEParEeaPg87DEVXZpQ"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_tVBUwParEeaPg87DEVXZpQ" name="vbNull">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_hHn44PatEeaPg87DEVXZpQ" annotatedElement="_tVBUwParEeaPg87DEVXZpQ">
+          <body>Null 値 (無効な値)</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_2F2RMParEeaPg87DEVXZpQ" value="1"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Cf_dsPasEeaPg87DEVXZpQ" name="vbInteger">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_fYcaQPatEeaPg87DEVXZpQ" annotatedElement="_Cf_dsPasEeaPg87DEVXZpQ">
+          <body>整数型</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_EqniMPasEeaPg87DEVXZpQ" value="2"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_I2KVkPasEeaPg87DEVXZpQ" name="vbLong">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_do2r8PatEeaPg87DEVXZpQ" annotatedElement="_I2KVkPasEeaPg87DEVXZpQ">
+          <body>長整数型 (Long)</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_LI4mIPasEeaPg87DEVXZpQ" value="3"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_PHdUgPasEeaPg87DEVXZpQ" name="vbSingle">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_cVveQPatEeaPg87DEVXZpQ" annotatedElement="_PHdUgPasEeaPg87DEVXZpQ">
+          <body>単精度浮動小数点数型 (Single)</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_Rkk3MPasEeaPg87DEVXZpQ" value="4"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_TkL-gPasEeaPg87DEVXZpQ" name="vbDouble">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_bD-7cPatEeaPg87DEVXZpQ" annotatedElement="_TkL-gPasEeaPg87DEVXZpQ">
+          <body>倍精度浮動小数点数型 (Double)</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_VGwkgPasEeaPg87DEVXZpQ" value="5"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_XIS-cPasEeaPg87DEVXZpQ" name="vbCurrency">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_ZmPLEPatEeaPg87DEVXZpQ" annotatedElement="_XIS-cPasEeaPg87DEVXZpQ">
+          <body>通貨型 (Currency)</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_Y-PMYPasEeaPg87DEVXZpQ" value="6"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_a1HOcPasEeaPg87DEVXZpQ" name="vbDate">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_YQ4hsPatEeaPg87DEVXZpQ" annotatedElement="_a1HOcPasEeaPg87DEVXZpQ">
+          <body>日付型 (Date)</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_cnSWsPasEeaPg87DEVXZpQ" value="7"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_e7jfYPasEeaPg87DEVXZpQ" name="vbString">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_SkwFUPatEeaPg87DEVXZpQ" annotatedElement="_e7jfYPasEeaPg87DEVXZpQ">
+          <body>文字列型</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_gOhjIPasEeaPg87DEVXZpQ" value="8"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_iONi8PasEeaPg87DEVXZpQ" name="vbObject">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_QhS_0PatEeaPg87DEVXZpQ" annotatedElement="_iONi8PasEeaPg87DEVXZpQ">
+          <body>オートメーション オブジェクト</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_j0u00PasEeaPg87DEVXZpQ" value="9"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_lkNOYPasEeaPg87DEVXZpQ" name="vbError">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_Ub4mEPatEeaPg87DEVXZpQ" annotatedElement="_lkNOYPasEeaPg87DEVXZpQ">
+          <body>エラー型</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_nHbUoPasEeaPg87DEVXZpQ" value="10"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_q7mw4PasEeaPg87DEVXZpQ" name="vbBoolean">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_WGftwPatEeaPg87DEVXZpQ" annotatedElement="_q7mw4PasEeaPg87DEVXZpQ">
+          <body>ブール型 (Boolean)</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_sgAi4PasEeaPg87DEVXZpQ" value="11"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_vMIK4PasEeaPg87DEVXZpQ" name="vbVariant">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_zVmhsPasEeaPg87DEVXZpQ" annotatedElement="_vMIK4PasEeaPg87DEVXZpQ">
+          <body>バリアント型 (Variant) (バリアント型配列にのみ使用)</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_2G6LsPasEeaPg87DEVXZpQ" value="12"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_6pwEwPasEeaPg87DEVXZpQ" name="vbDataObject&#x9;">
+        <ownedComment xmi:type="uml:Comment" xmi:id="__ilb8PasEeaPg87DEVXZpQ" annotatedElement="_6pwEwPasEeaPg87DEVXZpQ">
+          <body>非オートメーション オブジェクト</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_8TxWkPasEeaPg87DEVXZpQ" value="13"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_DJDMUPatEeaPg87DEVXZpQ" name="vbByte">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_Ni4t8PatEeaPg87DEVXZpQ" annotatedElement="_DJDMUPatEeaPg87DEVXZpQ">
+          <body>バイト型</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_FSuOkPatEeaPg87DEVXZpQ" value="17"/>
+      </ownedLiteral>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_HLl0sPatEeaPg87DEVXZpQ" name="vbArray">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_LiNPoPatEeaPg87DEVXZpQ" annotatedElement="_HLl0sPatEeaPg87DEVXZpQ">
+          <body>配列 (Array)</body>
+        </ownedComment>
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_JTII8PatEeaPg87DEVXZpQ" value="8192"/>
+      </ownedLiteral>
+    </nestedClassifier>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_MtNpMPa4EeaPg87DEVXZpQ" name="Tristateの定数">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_bBpYIPa4EeaPg87DEVXZpQ" name="vbFalse">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_bBpYIfa4EeaPg87DEVXZpQ"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_dncVsPa4EeaPg87DEVXZpQ" name="vbTrue">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_dncVsfa4EeaPg87DEVXZpQ" value="-1"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_kj-qAPa4EeaPg87DEVXZpQ" name="vbUseDefault">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_ntOS4Pa4EeaPg87DEVXZpQ">
+        <body>[地域のプロパティ] の設定値を使用</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_kj-qAfa4EeaPg87DEVXZpQ" value="-2"/>
+    </ownedLiteral>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_xeBekPa4EeaPg87DEVXZpQ" name="文字列の定数">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Kfn60Pa5EeaPg87DEVXZpQ" name="vbCr">
+      <specification xmi:type="uml:LiteralString" xmi:id="_Kfn60fa5EeaPg87DEVXZpQ" name="Chr(13)"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_586WcPa4EeaPg87DEVXZpQ" name="VbCrLf">
+      <specification xmi:type="uml:LiteralString" xmi:id="_586Wcfa4EeaPg87DEVXZpQ" value="Chr(13)、Chr(10)"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Tkd_cPa5EeaPg87DEVXZpQ" name="vbFormFeed">
+      <specification xmi:type="uml:LiteralString" xmi:id="_Tkd_cfa5EeaPg87DEVXZpQ" value="Chr(12)"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_XH5p8Pa5EeaPg87DEVXZpQ" name="vbLf">
+      <specification xmi:type="uml:LiteralString" xmi:id="_XH5p8fa5EeaPg87DEVXZpQ" value="Chr(10)"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_eaKWoPa5EeaPg87DEVXZpQ" name="vbNewLine">
+      <specification xmi:type="uml:LiteralString" xmi:id="_hFTuQPa5EeaPg87DEVXZpQ" value="Chr(13)、Chr(10)"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_lN1C0Pa5EeaPg87DEVXZpQ" name="vbNullChar">
+      <specification xmi:type="uml:LiteralString" xmi:id="_lN1C0fa5EeaPg87DEVXZpQ" value="Chr(0)"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_ubqrYPa5EeaPg87DEVXZpQ" name="vbNullString">
+      <specification xmi:type="uml:LiteralString" xmi:id="_ubqrYfa5EeaPg87DEVXZpQ" value="値 0 を持つ文字列">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_ubqrYva5EeaPg87DEVXZpQ">
+          <body>長さ 0 の文字列 (&quot;&quot;) とは異なる。外部プロシージャを呼び出す場合に使用。</body>
+        </ownedComment>
+      </specification>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_0Vm6QPa5EeaPg87DEVXZpQ" name="vbTab">
+      <specification xmi:type="uml:LiteralString" xmi:id="_0Vm6Qfa5EeaPg87DEVXZpQ" value="Chr(9)"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_3aEJwPa5EeaPg87DEVXZpQ" name="vbVerticalTab">
+      <specification xmi:type="uml:LiteralString" xmi:id="_3aEJwfa5EeaPg87DEVXZpQ" value="Chr(11)"/>
+    </ownedLiteral>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_fQFckPa6EeaPg87DEVXZpQ" name="MsgBox関数の定数">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_mqoikPa6EeaPg87DEVXZpQ" name="vbOKOnly">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_mqoikfa6EeaPg87DEVXZpQ"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_pUzCwPa6EeaPg87DEVXZpQ" name="vbOKCancel">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_pUzCwfa6EeaPg87DEVXZpQ" value="1"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_te7g4Pa6EeaPg87DEVXZpQ" name="vbAbortRetryIgnore">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_te7g4fa6EeaPg87DEVXZpQ" value="2"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_wYfH8Pa6EeaPg87DEVXZpQ" name="vbYesNoCancel">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_wYfH8fa6EeaPg87DEVXZpQ" value="3"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_zI72UPa6EeaPg87DEVXZpQ" name="vbYesNo">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_zI72Ufa6EeaPg87DEVXZpQ" value="4"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_1h_YYPa6EeaPg87DEVXZpQ" name="vbRetryCancel">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_1h_YYfa6EeaPg87DEVXZpQ" value="5"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_7laTYPa6EeaPg87DEVXZpQ" name="vbCritical">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_7laTYva6EeaPg87DEVXZpQ">
+        <body>警告メッセージ アイコンを表示</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_7laTYfa6EeaPg87DEVXZpQ" value="16"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_DVu1EPa7EeaPg87DEVXZpQ" name="vbQuestion">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_DVu1Efa7EeaPg87DEVXZpQ" value="32"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_GpN_EPa7EeaPg87DEVXZpQ" name="vbExclamation">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_GpN_Efa7EeaPg87DEVXZpQ" value="48"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_JF0kYPa7EeaPg87DEVXZpQ" name="vbInformation">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_JF0kYfa7EeaPg87DEVXZpQ" value="64"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_MTVpQPa7EeaPg87DEVXZpQ" name="vbDefaultButton1">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_MTVpQfa7EeaPg87DEVXZpQ"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_PkLH4Pa7EeaPg87DEVXZpQ" name="vbDefaultButton2">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_PkLH4fa7EeaPg87DEVXZpQ" value="256"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_S6I-IPa7EeaPg87DEVXZpQ" name="vbDefaultButton3">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_S6I-Ifa7EeaPg87DEVXZpQ" value="512"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_WDAMgPa7EeaPg87DEVXZpQ" name="vbDefaultButton4">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_WDAMgfa7EeaPg87DEVXZpQ" value="768"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_ZiSW0Pa7EeaPg87DEVXZpQ" name="vbApplicationModal">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_ZiSW0fa7EeaPg87DEVXZpQ"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_eGaCQPa7EeaPg87DEVXZpQ" name="vbSystemModal">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_eGaCQfa7EeaPg87DEVXZpQ" value="4096"/>
+    </ownedLiteral>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_GQwJ0Pa9EeaPg87DEVXZpQ" name="システムエラー番号の上限">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_RoO_cPa9EeaPg87DEVXZpQ" name="vbObjectError">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_RoO_cfa9EeaPg87DEVXZpQ">
+        <body>カスタム エラー番号は、この定数の値よりも大きい値とする。例えばvbObjectError + 1</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_RoO_cva9EeaPg87DEVXZpQ" value="-2147221504"/>
+    </ownedLiteral>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_gSYfsPa9EeaPg87DEVXZpQ" name="日付形式の定数">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_je2bsPa9EeaPg87DEVXZpQ" name="vbGeneralDate">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_je2bsfa9EeaPg87DEVXZpQ"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_rAck4Pa9EeaPg87DEVXZpQ" name="vbLongDate">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_rAck4va9EeaPg87DEVXZpQ">
+        <body>長い形式で日付を表示</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_rAck4fa9EeaPg87DEVXZpQ" value="1"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_vS7GsPa9EeaPg87DEVXZpQ" name="vbShortDate">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_vS7Gsva9EeaPg87DEVXZpQ">
+        <body>短い形式で日付を表示</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_vS7Gsfa9EeaPg87DEVXZpQ" value="2"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_2IWtcPa9EeaPg87DEVXZpQ" name="vbLongTime">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_2IWtcva9EeaPg87DEVXZpQ">
+        <body>長い形式で時刻を表示</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_2IWtcfa9EeaPg87DEVXZpQ" value="3"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="__Uyn0Pa9EeaPg87DEVXZpQ" name="vbShortTime">
+      <ownedComment xmi:type="uml:Comment" xmi:id="__Uyn0fa9EeaPg87DEVXZpQ">
+        <body>短い形式で時刻を表示</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="__Uyn0va9EeaPg87DEVXZpQ" value="4"/>
+    </ownedLiteral>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_JSV2EPa-EeaPg87DEVXZpQ" name="日付と時刻の定数">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_OTajQPa-EeaPg87DEVXZpQ" name="vbSunday">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_OTajQfa-EeaPg87DEVXZpQ" value="1"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_RDXiYPa-EeaPg87DEVXZpQ" name="vbMonday">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_RDXiYfa-EeaPg87DEVXZpQ" value="2"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_TtVOQPa-EeaPg87DEVXZpQ" name="vbTuesday">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_TtVOQfa-EeaPg87DEVXZpQ" value="3"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_V9U68Pa-EeaPg87DEVXZpQ" name="vbWednesday">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_V9U68fa-EeaPg87DEVXZpQ" value="4"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Yt3v8Pa-EeaPg87DEVXZpQ" name="vbThursday">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_Yt3v8fa-EeaPg87DEVXZpQ" value="5"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_cJRf0Pa-EeaPg87DEVXZpQ" name="vbFriday">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_cJRf0fa-EeaPg87DEVXZpQ" value="6"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_fSUUYPa-EeaPg87DEVXZpQ" name="vbSaturday">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_fSUUYfa-EeaPg87DEVXZpQ" value="7"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_jZHxsPa-EeaPg87DEVXZpQ" name="vbUseSystemDayOfWeek">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_jZHxsfa-EeaPg87DEVXZpQ">
+        <body>システムで指定された曜日を週の最初の曜日として使用</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_jZHxsva-EeaPg87DEVXZpQ"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_py2T4Pa-EeaPg87DEVXZpQ" name="vbFirstJan1">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_py2T4fa-EeaPg87DEVXZpQ">
+        <body>1 月 1 日を含む週から開始</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_py2T4va-EeaPg87DEVXZpQ" value="1"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_t2z4kPa-EeaPg87DEVXZpQ" name="vbFirstFourDays">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_xSRS0Pa-EeaPg87DEVXZpQ">
+        <body>新しい年の少なくとも 4 日間を含む週から開始</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_t2z4kfa-EeaPg87DEVXZpQ" value="2"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_3G6K8Pa-EeaPg87DEVXZpQ" name="vbFirstFullWeek">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_5_FR8Pa-EeaPg87DEVXZpQ">
+        <body>新しい年の 1 週間を含む最初の週から開始</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_3G6K8fa-EeaPg87DEVXZpQ" value="3"/>
+    </ownedLiteral>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="__Tpi4Pa-EeaPg87DEVXZpQ" name="色の定数">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_CjUj4Pa_EeaPg87DEVXZpQ" name="vbBlack">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_CjUj4fa_EeaPg87DEVXZpQ" name="&amp;h00"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Jzm6oPa_EeaPg87DEVXZpQ" name="vbRed">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_UExBYPa_EeaPg87DEVXZpQ" name="&amp;hFF" value="255"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_fTnfcPa_EeaPg87DEVXZpQ" name="vbGreen">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_fTnfcfa_EeaPg87DEVXZpQ" name="&amp;hFF00" value="65280"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_m6d8EPa_EeaPg87DEVXZpQ" name="vbYellow">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_m6d8Efa_EeaPg87DEVXZpQ" name="&amp;hFFFF" value="65535"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_v1zfYPa_EeaPg87DEVXZpQ" name="vbBlue">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_v1zfYfa_EeaPg87DEVXZpQ" name="&amp;hFF0000" value="16711680"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_4Ivl8Pa_EeaPg87DEVXZpQ" name="vbMagenta">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_4Ivl8fa_EeaPg87DEVXZpQ" name="&amp;hFF00FF" value="16711935"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_9bJ6wPa_EeaPg87DEVXZpQ" name="vbCyan">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_CbOiYPbAEeaPg87DEVXZpQ" name="&amp;hFFFF00" value="16776960"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Mafn4PbAEeaPg87DEVXZpQ" name="vbWhite">
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_Mafn4fbAEeaPg87DEVXZpQ" name="&amp;hFFFFFF" value="16777215"/>
+    </ownedLiteral>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_0T5l4PbAEeaPg87DEVXZpQ" name="VBScriptBaseClass">
+    <nestedClassifier xmi:type="uml:Signal" xmi:id="_Ty8msPbBEeaPg87DEVXZpQ" name="Initialize">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_YI7vgPbBEeaPg87DEVXZpQ">
+        <body>クラスのインスタンスが作成されたときに発生</body>
+      </ownedComment>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Signal" xmi:id="_vGCH8PbCEeaPg87DEVXZpQ" name="Terminate">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_zfmJMPbCEeaPg87DEVXZpQ">
+        <body>インスタンスが終了したときに発生</body>
+      </ownedComment>
+    </nestedClassifier>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_WVYKYPbFEeaPg87DEVXZpQ" name="VBScriptErrorClass">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_hm3swPbFEeaPg87DEVXZpQ" name="Description" visibility="public" type="_qBs48PaiEeaPg87DEVXZpQ">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_rFzsYPbFEeaPg87DEVXZpQ">
+        <body>エラーを説明する文字列</body>
+      </ownedComment>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_vn-3EPbFEeaPg87DEVXZpQ" name="HelpContext" visibility="public" type="_e993APaoEeaPg87DEVXZpQ">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_2hyAcPbFEeaPg87DEVXZpQ">
+        <body>ヘルプ ファイルのトピックを表すコンテキスト番号を設定する。値の取得も可能</body>
+      </ownedComment>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_6n8kkPbFEeaPg87DEVXZpQ" name="HelpFile" visibility="public" type="_qBs48PaiEeaPg87DEVXZpQ">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_A5s2gPbGEeaPg87DEVXZpQ">
+        <body>ヘルプ ファイルへのパスを設定する。値の取得も可能</body>
+      </ownedComment>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Ej20EPbGEeaPg87DEVXZpQ" name="Number" visibility="public" type="_e993APaoEeaPg87DEVXZpQ">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_Vc5NwPbGEeaPg87DEVXZpQ">
+        <body>エラーを指定する数値を設定する。値の取得も可能</body>
+      </ownedComment>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ZDBm8PbGEeaPg87DEVXZpQ" name="Source" visibility="public" type="_qBs48PaiEeaPg87DEVXZpQ">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_gKIzkPbGEeaPg87DEVXZpQ">
+        <body>エラーを発生させたオブジェクトまたはアプリケーションの名前を設定する。値の取得も可能</body>
+      </ownedComment>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_ka3B4PbGEeaPg87DEVXZpQ" name="Clear">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_qnduEPbGEeaPg87DEVXZpQ">
+        <body>すべてのプロパティの設定値をクリア</body>
+      </ownedComment>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_uaNm8PbGEeaPg87DEVXZpQ" name="Raise">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_1ZQcsPbGEeaPg87DEVXZpQ" name="number" type="_e993APaoEeaPg87DEVXZpQ">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_1ZQcsfbGEeaPg87DEVXZpQ">
+          <body>エラー番号</body>
+        </ownedComment>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="__OrpsPbGEeaPg87DEVXZpQ" name="source" type="_qBs48PaiEeaPg87DEVXZpQ"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_HSwN0PbHEeaPg87DEVXZpQ" name="description" type="_qBs48PaiEeaPg87DEVXZpQ"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_L0_C4PbHEeaPg87DEVXZpQ" name="helpfile" type="_qBs48PaiEeaPg87DEVXZpQ"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_QAYFQPbHEeaPg87DEVXZpQ" name="helpcontext" type="_e993APaoEeaPg87DEVXZpQ"/>
+    </ownedOperation>
+  </packagedElement>
+</uml:Model>
