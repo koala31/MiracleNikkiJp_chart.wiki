@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.2/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/viewpoints/policy/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML">
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:configuration="http://www.eclipse.org/papyrus/infra/viewpoints/configuration" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.2/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/viewpoints/policy/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML">
   <notation:Diagram xmi:id="_De23IOoeEeaXT-1f4brhNA" type="UseCase" name="UseCase Diagram" measurementUnit="Pixel">
     <children xmi:type="notation:Shape" xmi:id="__BHykOsEEeawNa5hkF0Rkg" type="Package_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="__BjQYOsEEeawNa5hkF0Rkg" type="Package_NameLabel"/>
@@ -2915,5 +2915,44 @@
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_AEXSgPRsEeaappq_EqaKWA" id="(0.2,0.4)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_AEXSgfRsEeaappq_EqaKWA" id="(1.0,0.7)"/>
     </edges>
+  </notation:Diagram>
+  <notation:Diagram xmi:id="_kZJrIPaZEeaZrp-2BEdnyw" type="PapyrusUMLClassDiagram" name="script_ClassDiagram1" measurementUnit="Pixel">
+    <children xmi:type="notation:Shape" xmi:id="_mT45gPaZEeaZrp-2BEdnyw" type="Class_Shape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_mUQF4PaZEeaZrp-2BEdnyw" type="Class_NameLabel"/>
+      <children xmi:type="notation:DecorationNode" xmi:id="_mUQF4faZEeaZrp-2BEdnyw" type="Class_FloatingNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_mUQF4vaZEeaZrp-2BEdnyw" y="5"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_mURUAPaZEeaZrp-2BEdnyw" type="Class_AttributeCompartment">
+        <children xmi:type="notation:Shape" xmi:id="_WAkmkPaaEeaZrp-2BEdnyw" type="Property_ClassAttributeLabel">
+          <element xmi:type="uml:Property" href="model.uml#_WAZAYPaaEeaZrp-2BEdnyw"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_WAkmkfaaEeaZrp-2BEdnyw"/>
+        </children>
+        <styles xmi:type="notation:TitleStyle" xmi:id="_mURUAfaZEeaZrp-2BEdnyw"/>
+        <styles xmi:type="notation:SortingStyle" xmi:id="_mURUAvaZEeaZrp-2BEdnyw"/>
+        <styles xmi:type="notation:FilteringStyle" xmi:id="_mURUA_aZEeaZrp-2BEdnyw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mURUBPaZEeaZrp-2BEdnyw"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_mURUBfaZEeaZrp-2BEdnyw" type="Class_OperationCompartment">
+        <styles xmi:type="notation:TitleStyle" xmi:id="_mURUBvaZEeaZrp-2BEdnyw"/>
+        <styles xmi:type="notation:SortingStyle" xmi:id="_mURUB_aZEeaZrp-2BEdnyw"/>
+        <styles xmi:type="notation:FilteringStyle" xmi:id="_mURUCPaZEeaZrp-2BEdnyw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mURUCfaZEeaZrp-2BEdnyw"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_mURUCvaZEeaZrp-2BEdnyw" type="Class_NestedClassifierCompartment">
+        <styles xmi:type="notation:TitleStyle" xmi:id="_mURUC_aZEeaZrp-2BEdnyw"/>
+        <styles xmi:type="notation:SortingStyle" xmi:id="_mURUDPaZEeaZrp-2BEdnyw"/>
+        <styles xmi:type="notation:FilteringStyle" xmi:id="_mURUDfaZEeaZrp-2BEdnyw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mURUDvaZEeaZrp-2BEdnyw"/>
+      </children>
+      <element xmi:type="uml:Class" href="model.uml#_mTlXgPaZEeaZrp-2BEdnyw"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mT45gfaZEeaZrp-2BEdnyw" x="80" y="60"/>
+    </children>
+    <styles xmi:type="notation:StringValueStyle" xmi:id="_kZJrIfaZEeaZrp-2BEdnyw" name="diagram_compatibility_version" stringValue="1.2.0"/>
+    <styles xmi:type="notation:DiagramStyle" xmi:id="_kZJrIvaZEeaZrp-2BEdnyw"/>
+    <styles xmi:type="style:PapyrusViewStyle" xmi:id="_kZJrI_aZEeaZrp-2BEdnyw">
+      <owner xmi:type="uml:Component" href="model.uml#_8GdvAPRqEeaappq_EqaKWA"/>
+      <configuration xmi:type="configuration:PapyrusDiagram" href="platform:/plugin/org.eclipse.papyrus.uml.diagram.clazz/model/clazzdiagram.configuration#_zzf4YHDtEeWh-MssWmCB_A"/>
+    </styles>
+    <element xmi:type="uml:Component" href="model.uml#_8GdvAPRqEeaappq_EqaKWA"/>
   </notation:Diagram>
 </xmi:XMI>

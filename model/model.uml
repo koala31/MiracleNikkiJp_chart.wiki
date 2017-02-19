@@ -214,6 +214,9 @@
     <packagedElement xmi:type="uml:Usage" xmi:id="_vvbLwPRoEeaappq_EqaKWA" client="_7s78EPRnEeaappq_EqaKWA" supplier="_rYp_0PRoEeaappq_EqaKWA"/>
     <packagedElement xmi:type="uml:Component" xmi:id="_8GdvAPRqEeaappq_EqaKWA" name="MiracleNikkiJp_script.vbs">
       <ownedAttribute xmi:type="uml:Port" xmi:id="_JgGpoPRrEeaappq_EqaKWA" name="処理要求" type="_kR7GUPRrEeaappq_EqaKWA" aggregation="composite"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_mTlXgPaZEeaZrp-2BEdnyw" name="CGlobals">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_WAZAYPaaEeaZrp-2BEdnyw" name="VersionString" visibility="public" isReadOnly="true"/>
+      </packagedElement>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_kR7GUPRrEeaappq_EqaKWA" name="コマンド"/>
     <packagedElement xmi:type="uml:Usage" xmi:id="_AD5YcPRsEeaappq_EqaKWA" client="_JgGpoPRrEeaappq_EqaKWA" supplier="_kR7GUPRrEeaappq_EqaKWA"/>
