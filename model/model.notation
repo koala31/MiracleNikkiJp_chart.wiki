@@ -2999,6 +2999,32 @@
       <element xmi:type="uml:Component" href="model.uml#_8GdvAPRqEeaappq_EqaKWA"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U-LKEfbJEeaPg87DEVXZpQ" x="150" y="296"/>
     </children>
+    <children xmi:type="notation:Shape" xmi:id="_hsvOsPeKEeaWmPNWR3QBWw" type="Class_Shape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_hswc0PeKEeaWmPNWR3QBWw" type="Class_NameLabel"/>
+      <children xmi:type="notation:DecorationNode" xmi:id="_hswc0feKEeaWmPNWR3QBWw" type="Class_FloatingNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_hswc0veKEeaWmPNWR3QBWw" y="5"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_hswc0_eKEeaWmPNWR3QBWw" type="Class_AttributeCompartment">
+        <styles xmi:type="notation:TitleStyle" xmi:id="_hswc1PeKEeaWmPNWR3QBWw"/>
+        <styles xmi:type="notation:SortingStyle" xmi:id="_hswc1feKEeaWmPNWR3QBWw"/>
+        <styles xmi:type="notation:FilteringStyle" xmi:id="_hswc1veKEeaWmPNWR3QBWw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hswc1_eKEeaWmPNWR3QBWw"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_hswc2PeKEeaWmPNWR3QBWw" type="Class_OperationCompartment">
+        <styles xmi:type="notation:TitleStyle" xmi:id="_hswc2feKEeaWmPNWR3QBWw"/>
+        <styles xmi:type="notation:SortingStyle" xmi:id="_hswc2veKEeaWmPNWR3QBWw"/>
+        <styles xmi:type="notation:FilteringStyle" xmi:id="_hswc2_eKEeaWmPNWR3QBWw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hswc3PeKEeaWmPNWR3QBWw"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_hswc3feKEeaWmPNWR3QBWw" type="Class_NestedClassifierCompartment">
+        <styles xmi:type="notation:TitleStyle" xmi:id="_hswc3veKEeaWmPNWR3QBWw"/>
+        <styles xmi:type="notation:SortingStyle" xmi:id="_hswc3_eKEeaWmPNWR3QBWw"/>
+        <styles xmi:type="notation:FilteringStyle" xmi:id="_hswc4PeKEeaWmPNWR3QBWw"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hswc4feKEeaWmPNWR3QBWw"/>
+      </children>
+      <element xmi:type="uml:Class" href="ExcelObjectModel.uml#_VS0QMPeAEeaWmPNWR3QBWw"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hsvOsfeKEeaWmPNWR3QBWw" x="534" y="292"/>
+    </children>
     <styles xmi:type="notation:StringValueStyle" xmi:id="_kZJrIfaZEeaZrp-2BEdnyw" name="diagram_compatibility_version" stringValue="1.2.0"/>
     <styles xmi:type="notation:DiagramStyle" xmi:id="_kZJrIvaZEeaZrp-2BEdnyw"/>
     <styles xmi:type="style:PapyrusViewStyle" xmi:id="_kZJrI_aZEeaZrp-2BEdnyw">

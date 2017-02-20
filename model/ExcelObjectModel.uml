@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_NPQCYPeAEeaWmPNWR3QBWw" name="ExcelAutomation">
+  <packagedElement xmi:type="uml:Class" xmi:id="_VS0QMPeAEeaWmPNWR3QBWw" name="Excel.Application">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_yX_V8PeIEeaWmPNWR3QBWw" name="ActiveCell" type="_1PYMEPeDEeaWmPNWR3QBWw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_fz3lYPeGEeaWmPNWR3QBWw" name="ActiveWindow" type="_CspiIPeHEeaWmPNWR3QBWw" isReadOnly="true"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_LnZsEPeGEeaWmPNWR3QBWw" name="ActiveSheet" type="_M80xcPeHEeaWmPNWR3QBWw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_i_vEcPeGEeaWmPNWR3QBWw" name="ActiveWorkbook" type="_89x60PeGEeaWmPNWR3QBWw" isReadOnly="true"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_1t2JYPeGEeaWmPNWR3QBWw" name="Application" type="_VS0QMPeAEeaWmPNWR3QBWw" isReadOnly="true"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_r2SHAPeJEeaWmPNWR3QBWw" name="AskToUpdateLinks">
+      <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_BtGM0PeLEeaWmPNWR3QBWw" name="CalculateBeforeSave">
+      <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_FtgHMPeLEeaWmPNWR3QBWw" name="Calculation" type="_SjVKIPeLEeaWmPNWR3QBWw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_7MslcPeLEeaWmPNWR3QBWw" name="CalculationState" type="__Y3q8PeLEeaWmPNWR3QBWw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_hta5QPeMEeaWmPNWR3QBWw" name="Caption">
+      <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_reo7sPeMEeaWmPNWR3QBWw" name="CellDragAndDrop">
+      <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_OqUJ0PeOEeaWmPNWR3QBWw" name="Columns" type="_1PYMEPeDEeaWmPNWR3QBWw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_pX-fQPeOEeaWmPNWR3QBWw" name="Cursor" type="_tN8rQPeOEeaWmPNWR3QBWw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_72vOsPeQEeaWmPNWR3QBWw" name="Interactive">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_B5yWQPeREeaWmPNWR3QBWw">
+        <body>True の場合、Excel が対話モードになります。既定値は True です。このプロパティが False に設定されると、キーボードやマウスからの入力を受け付けなくなります。ただし、表示されたダイアログ ボックスへの入力は可能です。値の取得および設定が可能です。&#xD;
+入力できない状態にしておくと、マクロで Excel のオブジェクトを移動したりアクティブにしているときに、ユーザーからの干渉を防ぐことができます。</body>
+      </ownedComment>
+      <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_fLEfAPeREeaWmPNWR3QBWw" name="Name">
+      <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ma2fcPeREeaWmPNWR3QBWw" name="Names">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_4t_foPeREeaWmPNWR3QBWw">
+        <body>作業中のブックのすべての名前を表す Names コレクションを返します。&#xD;
+各 Name オブジェクトは、セル範囲に付けられている名前を表します。名前には、組み込みの名前 (Database、Print_Area、Auto_Open など) またはユーザー定義の名前を使用できます。</body>
+      </ownedComment>
+      <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zcCd0PeREeaWmPNWR3QBWw"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zcH9YPeREeaWmPNWR3QBWw" value="*"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_FCou0PeXEeaycqgsZ8Ixow" name="Ready">
+      <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_MbM30PeXEeaycqgsZ8Ixow" name="Rows" type="_1PYMEPeDEeaWmPNWR3QBWw" isReadOnly="true"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_YK1uwPeXEeaycqgsZ8Ixow" name="ScreenUpdating">
+      <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_hEhsQPeXEeaycqgsZ8Ixow" name="Sheets" type="__GKtMPeSEeaWmPNWR3QBWw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_GF9-oPeYEeaycqgsZ8Ixow" name="Visible">
+      <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ZsXWcPeYEeaycqgsZ8Ixow" name="Windows" type="_Oe5_gPeYEeaycqgsZ8Ixow" isReadOnly="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_gW7xAPeYEeaycqgsZ8Ixow">
+        <body>すべてのブックのウィンドウを表す Windows コレクションを返します。</body>
+      </ownedComment>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_v78XAPeYEeaycqgsZ8Ixow" name="Workbooks" type="_yZBFIPeSEeaWmPNWR3QBWw" isReadOnly="true"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_3R4CwPeYEeaycqgsZ8Ixow" name="Worksheets" type="_M80xcPeHEeaWmPNWR3QBWw">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_7evr0PeYEeaycqgsZ8Ixow">
+        <body>Application オブジェクトでは、作業中のブックのすべてのワークシートを表す Sheets コレクションを返します。Workbook オブジェクトでは、指定されたブックのすべてのワークシートを表す Sheets コレクションを返します。値の取得のみ可能です。Sheets オブジェクトの値を使用します。</body>
+      </ownedComment>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_aob-IPeNEeaWmPNWR3QBWw" name="Cells">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_ijP4kPeNEeaWmPNWR3QBWw" name="Row">
+        <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_o0E9cPeNEeaWmPNWR3QBWw" name="Column">
+        <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_ux2jcPeNEeaWmPNWR3QBWw" type="_1PYMEPeDEeaWmPNWR3QBWw" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_mrOrgPeWEeaycqgsZ8Ixow" name="Range">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_0McNwPeWEeaycqgsZ8Ixow" name="Cell1">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_0McNwfeWEeaycqgsZ8Ixow">
+          <body>範囲の名前を指定します。A1 形式の参照をコード記述時の言語で指定します。範囲名には、範囲を表す演算子 (:)、共通部分を表す演算子 (スペース)、または複数の範囲を表す演算子 (,) を含めることができます。ドル記号 ($) を含めることもできますが、無視されます。範囲の任意の部分には、ローカルに定義した名前を使用できます。名前を使用する場合、その名前はコード記述時の言語で表されたものと見なされます。</body>
+        </ownedComment>
+        <type xmi:type="uml:Class" href="VBScriptTypes.uml#_XH5zUPagEeaZrp-2BEdnyw"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_6pdUgPeWEeaycqgsZ8Ixow" name="Cell2">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_6pdUgfeWEeaycqgsZ8Ixow">
+          <body>セル範囲の左上隅と右下隅のセルを指定します。各引数には、単一のセル、列全体、または行全体を含む Range オブジェクト、あるいはコード記述時の言語で単一のセルの名前を示す文字列を指定できます。</body>
+        </ownedComment>
+        <type xmi:type="uml:Class" href="VBScriptTypes.uml#_XH5zUPagEeaZrp-2BEdnyw"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_94DXcPeWEeaycqgsZ8Ixow" type="_1PYMEPeDEeaWmPNWR3QBWw" direction="return"/>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_1PYMEPeDEeaWmPNWR3QBWw" name="Range"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="__GKtMPeSEeaWmPNWR3QBWw" name="Sheets"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_ykNogPeSEeaWmPNWR3QBWw" name="Worksheet"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_yZBFIPeSEeaWmPNWR3QBWw" name="Workbooks"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_89x60PeGEeaWmPNWR3QBWw" name="Workbook"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_Oe5_gPeYEeaycqgsZ8Ixow" name="Windows"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_CspiIPeHEeaWmPNWR3QBWw" name="Window"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_M80xcPeHEeaWmPNWR3QBWw" name="Worksheet"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_sTrfkPeHEeaWmPNWR3QBWw" memberEnd="_sTsGoveHEeaWmPNWR3QBWw _sTtUwPeHEeaWmPNWR3QBWw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_sTsGoPeHEeaWmPNWR3QBWw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_sTsGofeHEeaWmPNWR3QBWw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_sTtUwPeHEeaWmPNWR3QBWw" name="workbook" type="_89x60PeGEeaWmPNWR3QBWw" aggregation="shared" association="_sTrfkPeHEeaWmPNWR3QBWw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_-PC48PeHEeaWmPNWR3QBWw"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_-PGjUPeHEeaWmPNWR3QBWw" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_sTsGoveHEeaWmPNWR3QBWw" name="application" type="_yZBFIPeSEeaWmPNWR3QBWw" association="_sTrfkPeHEeaWmPNWR3QBWw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_G1H98PeIEeaWmPNWR3QBWw" memberEnd="_G1IlAfeIEeaWmPNWR3QBWw _G1JzIPeIEeaWmPNWR3QBWw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_G1H98feIEeaWmPNWR3QBWw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_G1IlAPeIEeaWmPNWR3QBWw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_G1JzIPeIEeaWmPNWR3QBWw" name="window" type="_CspiIPeHEeaWmPNWR3QBWw" aggregation="composite" association="_G1H98PeIEeaWmPNWR3QBWw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_LaVOgPeIEeaWmPNWR3QBWw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_LaaHAPeIEeaWmPNWR3QBWw" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_G1IlAfeIEeaWmPNWR3QBWw" name="application" type="_Oe5_gPeYEeaycqgsZ8Ixow" association="_G1H98PeIEeaWmPNWR3QBWw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="__dIAMPeIEeaWmPNWR3QBWw" memberEnd="__dInQveIEeaWmPNWR3QBWw __dLDgPeIEeaWmPNWR3QBWw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="__dInQPeIEeaWmPNWR3QBWw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="__dInQfeIEeaWmPNWR3QBWw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="__dLDgPeIEeaWmPNWR3QBWw" name="range" type="_1PYMEPeDEeaWmPNWR3QBWw" aggregation="composite" association="__dIAMPeIEeaWmPNWR3QBWw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_DR-K0PeJEeaWmPNWR3QBWw"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_DSCcQPeJEeaWmPNWR3QBWw" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="__dInQveIEeaWmPNWR3QBWw" name="worksheet" type="_M80xcPeHEeaWmPNWR3QBWw" association="__dIAMPeIEeaWmPNWR3QBWw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_SjVKIPeLEeaWmPNWR3QBWw" name="XlCalculation">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_vHd5APeLEeaWmPNWR3QBWw">
+      <body>計算モードを指定</body>
+    </ownedComment>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_fAeAQPeLEeaWmPNWR3QBWw" name="xlCalculationAutomatic">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_fAeAQfeLEeaWmPNWR3QBWw">
+        <body>Excel が再計算を制御</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_fAeAQveLEeaWmPNWR3QBWw" value="-4105"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_l-lo8PeLEeaWmPNWR3QBWw" name="xlCalculationManual">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_l-lo8feLEeaWmPNWR3QBWw">
+        <body>ユーザーが要求すると、計算が完了</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_l-lo8veLEeaWmPNWR3QBWw" value="-4135"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_rCkgMPeLEeaWmPNWR3QBWw" name="xlCalculationSemiautomatic">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_rCkgMfeLEeaWmPNWR3QBWw">
+        <body>Excel が再計算を制御しますが、テーブル内の変更は無視</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_rCkgMveLEeaWmPNWR3QBWw" value="2"/>
+    </ownedLiteral>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="__Y3q8PeLEeaWmPNWR3QBWw" name="XlCalculationState">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_EjCpwPeMEeaWmPNWR3QBWw" name="xlCalculating">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_EjCpwfeMEeaWmPNWR3QBWw">
+        <body>計算の処理中</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_EjCpwveMEeaWmPNWR3QBWw" value="1"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Ic4CEPeMEeaWmPNWR3QBWw" name="xlDone">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_Ic4CEfeMEeaWmPNWR3QBWw">
+        <body>計算完了</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_Ic4CEveMEeaWmPNWR3QBWw"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_Me_zsPeMEeaWmPNWR3QBWw" name="xlPending">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_Me_zsfeMEeaWmPNWR3QBWw">
+        <body>計算を引き起こす変更が行われましたが、再計算はまだ実行されていません</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_Me_zsveMEeaWmPNWR3QBWw" value="2"/>
+    </ownedLiteral>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_tN8rQPeOEeaWmPNWR3QBWw" name="XlMousePointer">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_1sdIoPeOEeaWmPNWR3QBWw" name="xlDefault">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_1sdIofeOEeaWmPNWR3QBWw">
+        <body>標準のポインター</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_1sdIoveOEeaWmPNWR3QBWw" value="-4143"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_8AHfEPeOEeaWmPNWR3QBWw" name="xlIBeam">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_8AHfEfeOEeaWmPNWR3QBWw">
+        <body>I 字型ポインター</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_8AHfEveOEeaWmPNWR3QBWw" value="3"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_B2CJkPePEeaWmPNWR3QBWw" name="xlNorthwestArrow">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_B2CJkfePEeaWmPNWR3QBWw">
+        <body>矢印型ポインター</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_B2CJkvePEeaWmPNWR3QBWw" value="1"/>
+    </ownedLiteral>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_IC1DAPePEeaWmPNWR3QBWw" name="xlWait">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_IC1DAfePEeaWmPNWR3QBWw">
+        <body>砂時計型ポインター</body>
+      </ownedComment>
+      <specification xmi:type="uml:LiteralInteger" xmi:id="_IC1DAvePEeaWmPNWR3QBWw" value="2"/>
+    </ownedLiteral>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_TMgl0PeSEeaWmPNWR3QBWw" name="Names">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_jVABcPeUEeaycqgsZ8Ixow">
+      <body>アプリケーションまたはブックにあるすべての Name オブジェクトのコレクションです。&#xD;
+各 Name オブジェクトは、セル範囲に付けられている名前を表します。名前には、組み込みの名前 (Database、Print_Area、Auto_Open など) またはユーザー定義の名前を使用できます。</body>
+    </ownedComment>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_vLJwEPeUEeaycqgsZ8Ixow" name="Application"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_xTG7EPeUEeaycqgsZ8Ixow" name="Count"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_zEyUEPeUEeaycqgsZ8Ixow" name="Creator"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_0siVAPeUEeaycqgsZ8Ixow" name="Parent"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_rsssMPeUEeaycqgsZ8Ixow" name="Add"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_tHKfEPeUEeaycqgsZ8Ixow" name="Item"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_d-p5wPeSEeaWmPNWR3QBWw" name="Name">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_crmEgPeUEeaycqgsZ8Ixow">
+      <body>セル範囲に付けられている名前を表します。名前は、Database、Print_Area、Auto_Open などのように組み込まれている名前、またはユーザー定義の名前のどちらかです。</body>
+    </ownedComment>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Ax_D4PeVEeaycqgsZ8Ixow" name="Name">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_CidjAPeVEeaycqgsZ8Ixow">
+        <body>オブジェクトの名前を表す文字列型 (String) の値を取得、または設定します。</body>
+      </ownedComment>
+      <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_VnJU4PeVEeaycqgsZ8Ixow" name="RefersTo">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_ZaPMAPeVEeaycqgsZ8Ixow">
+        <body>名前の参照先を示す数式を文字列として設定します。数式は等号 (=) で始まり、A1 形式で、コード記述時の言語で表します。値の取得および設定が可能です。文字列型 (String) の値を使用します。</body>
+      </ownedComment>
+      <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_llUo0PeVEeaycqgsZ8Ixow" name="RefersToR1C1">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_pWZGsPeVEeaycqgsZ8Ixow">
+        <body>指定された名前が参照している数式 (セル範囲) を設定します。数式は等号 (=) で始まり、R1C1 形式で、コード記述時の言語の文字列です。値の取得および設定が可能です。文字列型 (String) の値を使用します。</body>
+      </ownedComment>
+      <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_uCaJ4PeVEeaycqgsZ8Ixow" name="RefersToRange" type="_1PYMEPeDEeaWmPNWR3QBWw" isReadOnly="true">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_ye48QPeVEeaycqgsZ8Ixow">
+        <body>オブジェクトを返すプロパティです。Name オブジェクトの参照先の Range オブジェクトを返します。値の取得のみ可能です。</body>
+      </ownedComment>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_7ZoCoPeVEeaycqgsZ8Ixow" name="Value">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_-chL4PeVEeaycqgsZ8Ixow">
+        <body>名前の参照先を示す数式表す文字列型 (String) の値を取得、または設定します。</body>
+      </ownedComment>
+      <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_KIBJsPeWEeaycqgsZ8Ixow" name="WorkbookParameter">
+      <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_OjyxcPeWEeaycqgsZ8Ixow" name="ValidWorkbookParameter" isReadOnly="true">
+      <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_5o7WgPeUEeaycqgsZ8Ixow" name="Delete"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_jalW8PeSEeaWmPNWR3QBWw" memberEnd="_jal-AfeSEeaWmPNWR3QBWw _jaoaQPeSEeaWmPNWR3QBWw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_jalW8feSEeaWmPNWR3QBWw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_jal-APeSEeaWmPNWR3QBWw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jaoaQPeSEeaWmPNWR3QBWw" name="name" type="_d-p5wPeSEeaWmPNWR3QBWw" aggregation="composite" association="_jalW8PeSEeaWmPNWR3QBWw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_my_dMPeSEeaWmPNWR3QBWw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mzEVsPeSEeaWmPNWR3QBWw" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_jal-AfeSEeaWmPNWR3QBWw" name="names" type="_TMgl0PeSEeaWmPNWR3QBWw" association="_jalW8PeSEeaWmPNWR3QBWw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Q6jU0PeTEeaWmPNWR3QBWw" memberEnd="_Q6j74veTEeaWmPNWR3QBWw _Q6lKAPeTEeaWmPNWR3QBWw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Q6j74PeTEeaWmPNWR3QBWw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Q6j74feTEeaWmPNWR3QBWw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Q6lKAPeTEeaWmPNWR3QBWw" name="workbooks" type="_yZBFIPeSEeaWmPNWR3QBWw" aggregation="composite" association="_Q6jU0PeTEeaWmPNWR3QBWw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Q6j74veTEeaWmPNWR3QBWw" name="excel.application" type="_VS0QMPeAEeaWmPNWR3QBWw" association="_Q6jU0PeTEeaWmPNWR3QBWw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="__iSzEPeTEeaycqgsZ8Ixow" memberEnd="__iXEgPeTEeaycqgsZ8Ixow __iXrkPeTEeaycqgsZ8Ixow">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="__iV2YPeTEeaycqgsZ8Ixow" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="__iV2YfeTEeaycqgsZ8Ixow" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="__iXrkPeTEeaycqgsZ8Ixow" name="worksheets" type="__GKtMPeSEeaWmPNWR3QBWw" aggregation="composite" association="__iSzEPeTEeaycqgsZ8Ixow"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="__iXEgPeTEeaycqgsZ8Ixow" name="workbook" type="_89x60PeGEeaWmPNWR3QBWw" association="__iSzEPeTEeaycqgsZ8Ixow"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Gos1EPeUEeaycqgsZ8Ixow" memberEnd="_GouDMPeUEeaycqgsZ8Ixow _GouDMfeUEeaycqgsZ8Ixow">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_GotcIPeUEeaycqgsZ8Ixow" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_GotcIfeUEeaycqgsZ8Ixow" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_GouDMfeUEeaycqgsZ8Ixow" name="worksheet" type="_M80xcPeHEeaWmPNWR3QBWw" aggregation="composite" association="_Gos1EPeUEeaycqgsZ8Ixow">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_L1qCIPeUEeaycqgsZ8Ixow" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_L1uTkPeUEeaycqgsZ8Ixow" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_GouDMPeUEeaycqgsZ8Ixow" name="worksheets" type="__GKtMPeSEeaWmPNWR3QBWw" association="_Gos1EPeUEeaycqgsZ8Ixow"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_T5QIUPeYEeaycqgsZ8Ixow" memberEnd="_T5QvYfeYEeaycqgsZ8Ixow _T5R9gPeYEeaycqgsZ8Ixow">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_T5QIUfeYEeaycqgsZ8Ixow" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_T5QvYPeYEeaycqgsZ8Ixow" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_T5R9gPeYEeaycqgsZ8Ixow" name="windows" type="_Oe5_gPeYEeaycqgsZ8Ixow" aggregation="composite" association="_T5QIUPeYEeaycqgsZ8Ixow"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_T5QvYfeYEeaycqgsZ8Ixow" name="excel.application" type="_VS0QMPeAEeaWmPNWR3QBWw" association="_T5QIUPeYEeaycqgsZ8Ixow"/>
+  </packagedElement>
+</uml:Model>
