@@ -278,8 +278,6 @@
         <ownedAttribute xmi:type="uml:Property" xmi:id="_0flpYPteEeaH-IN0Jh3K-w" name="objApp">
           <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_VS0QMPeAEeaWmPNWR3QBWw"/>
         </ownedAttribute>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_ZUjCIftjEeaH-IN0Jh3K-w" name="objChart" type="_ZUh0APtjEeaH-IN0Jh3K-w" aggregation="composite" association="_ZUh0APtjEeaH-IN0Jh3K-w"/>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_npQd4_tjEeaH-IN0Jh3K-w" name="objBalance" type="_npQd4PtjEeaH-IN0Jh3K-w" aggregation="composite" association="_npQd4PtjEeaH-IN0Jh3K-w"/>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_sABp0vtjEeaH-IN0Jh3K-w" name="objItem" type="_sWyTEPtaEeaH-IN0Jh3K-w" aggregation="composite" association="_sABCwPtjEeaH-IN0Jh3K-w"/>
         <nestedClassifier xmi:type="uml:Association" xmi:id="_sABCwPtjEeaH-IN0Jh3K-w" memberEnd="_sABp0vtjEeaH-IN0Jh3K-w _sABp0_tjEeaH-IN0Jh3K-w">
           <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_sABp0PtjEeaH-IN0Jh3K-w" source="org.eclipse.papyrus">
@@ -320,26 +318,6 @@
         <ownedAttribute xmi:type="uml:Property" xmi:id="_SbxJQPtfEeaH-IN0Jh3K-w" name="objItemSheet">
           <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_ykNogPeSEeaWmPNWR3QBWw"/>
         </ownedAttribute>
-      </packagedElement>
-      <packagedElement xmi:type="uml:Class" xmi:id="__LOzEPtmEeapn4PSdHucTA" name="zzz">
-        <nestedClassifier xmi:type="uml:Association" xmi:id="_npQd4PtjEeaH-IN0Jh3K-w" name="aaaa" memberEnd="_npQd4_tjEeaH-IN0Jh3K-w _npRE8PtjEeaH-IN0Jh3K-w">
-          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_npQd4ftjEeaH-IN0Jh3K-w" source="org.eclipse.papyrus">
-            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_npQd4vtjEeaH-IN0Jh3K-w" key="nature" value="UML_Nature"/>
-          </eAnnotations>
-          <ownedEnd xmi:type="uml:Property" xmi:id="_npRE8PtjEeaH-IN0Jh3K-w" name="aaaa1" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_npQd4PtjEeaH-IN0Jh3K-w">
-            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_u5pQYPtlEearV5GpA8x2gA"/>
-            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_u5uv8PtlEearV5GpA8x2gA" value="1"/>
-          </ownedEnd>
-        </nestedClassifier>
-        <nestedClassifier xmi:type="uml:Association" xmi:id="_ZUh0APtjEeaH-IN0Jh3K-w" name="aaa" memberEnd="_ZUjCIftjEeaH-IN0Jh3K-w _ZUjCIvtjEeaH-IN0Jh3K-w">
-          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZUibEPtjEeaH-IN0Jh3K-w" source="org.eclipse.papyrus">
-            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ZUjCIPtjEeaH-IN0Jh3K-w" key="nature" value="UML_Nature"/>
-          </eAnnotations>
-          <ownedEnd xmi:type="uml:Property" xmi:id="_ZUjCIvtjEeaH-IN0Jh3K-w" name="aaa1" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_ZUh0APtjEeaH-IN0Jh3K-w">
-            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_qQEdMPtlEearV5GpA8x2gA"/>
-            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_qRO60PtlEearV5GpA8x2gA" value="1"/>
-          </ownedEnd>
-        </nestedClassifier>
       </packagedElement>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_kR7GUPRrEeaappq_EqaKWA" name="コマンド"/>
