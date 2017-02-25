@@ -212,10 +212,8 @@
       <ownedAttribute xmi:type="uml:Port" xmi:id="_rYp_0PRoEeaappq_EqaKWA" name="バランス" type="_-vpAcPRZEeaappq_EqaKWA" aggregation="composite"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Usage" xmi:id="_vvbLwPRoEeaappq_EqaKWA" client="_7s78EPRnEeaappq_EqaKWA" supplier="_rYp_0PRoEeaappq_EqaKWA"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_8GdvAPRqEeaappq_EqaKWA" name="MiracleNikkiJp_script.vbs" classifierBehavior="_4xKUAPbDEeaPg87DEVXZpQ">
+    <packagedElement xmi:type="uml:Component" xmi:id="_8GdvAPRqEeaappq_EqaKWA" name="MiracleNikkiJp_script.vbs">
       <ownedAttribute xmi:type="uml:Port" xmi:id="_JgGpoPRrEeaappq_EqaKWA" name="処理要求" type="_kR7GUPRrEeaappq_EqaKWA" aggregation="composite"/>
-      <ownedBehavior xmi:type="uml:Activity" xmi:id="_4xKUAPbDEeaPg87DEVXZpQ" name="Activity1"/>
-      <ownedBehavior xmi:type="uml:Interaction" xmi:id="_GZqKAPbEEeaPg87DEVXZpQ" name="Interaction1"/>
       <packagedElement xmi:type="uml:Class" xmi:id="_mTlXgPaZEeaZrp-2BEdnyw" name="CGlobals">
         <generalization xmi:type="uml:Generalization" xmi:id="_4i3EMPbBEeaPg87DEVXZpQ">
           <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
@@ -250,9 +248,144 @@
           </ownedLiteral>
         </nestedClassifier>
       </packagedElement>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_0j0bMPs0EeaH-IN0Jh3K-w" name="objItemBook">
+        <classifier xmi:type="uml:Class" href="ExcelObjectModel.uml#_89x60PeGEeaWmPNWR3QBWw"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_zMdNYPs5EeaH-IN0Jh3K-w" name="objBalanceBook">
+        <classifier xmi:type="uml:Class" href="ExcelObjectModel.uml#_89x60PeGEeaWmPNWR3QBWw"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_ve12sPs6EeaH-IN0Jh3K-w" name="objChartBook">
+        <classifier xmi:type="uml:Class" href="ExcelObjectModel.uml#_89x60PeGEeaWmPNWR3QBWw"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_o4u50PtEEeaH-IN0Jh3K-w" name="objItemSheet">
+        <classifier xmi:type="uml:Class" href="ExcelObjectModel.uml#_M80xcPeHEeaWmPNWR3QBWw"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_vHxO8PtEEeaH-IN0Jh3K-w" name="objBalanceSheet"/>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_yKqYMPtEEeaH-IN0Jh3K-w" name="objChartSheet">
+        <classifier xmi:type="uml:Class" href="ExcelObjectModel.uml#_ykNogPeSEeaWmPNWR3QBWw"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_rNgbAPtTEeaH-IN0Jh3K-w" name="objItem"/>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_vbW7gPtTEeaH-IN0Jh3K-w" name="objBalance"/>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_wxpZAPtTEeaH-IN0Jh3K-w" name="objChart"/>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_8EK5UPtXEeaH-IN0Jh3K-w" name="objMain"/>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_sq-24PtZEeaH-IN0Jh3K-w" name="objExcelApp">
+        <classifier xmi:type="uml:Class" href="ExcelObjectModel.uml#_VS0QMPeAEeaWmPNWR3QBWw"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_em0jIPtaEeaH-IN0Jh3K-w" name="CMain">
+        <generalization xmi:type="uml:Generalization" xmi:id="_zn1pYPtbEeaH-IN0Jh3K-w">
+          <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
+        </generalization>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_0flpYPteEeaH-IN0Jh3K-w" name="objApp">
+          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_VS0QMPeAEeaWmPNWR3QBWw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_ZUjCIftjEeaH-IN0Jh3K-w" name="objChart" type="_ZUh0APtjEeaH-IN0Jh3K-w" aggregation="composite" association="_ZUh0APtjEeaH-IN0Jh3K-w"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_npQd4_tjEeaH-IN0Jh3K-w" name="objBalance" type="_npQd4PtjEeaH-IN0Jh3K-w" aggregation="composite" association="_npQd4PtjEeaH-IN0Jh3K-w"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_sABp0vtjEeaH-IN0Jh3K-w" name="objItem" type="_sWyTEPtaEeaH-IN0Jh3K-w" aggregation="composite" association="_sABCwPtjEeaH-IN0Jh3K-w"/>
+        <nestedClassifier xmi:type="uml:Association" xmi:id="_sABCwPtjEeaH-IN0Jh3K-w" memberEnd="_sABp0vtjEeaH-IN0Jh3K-w _sABp0_tjEeaH-IN0Jh3K-w">
+          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_sABp0PtjEeaH-IN0Jh3K-w" source="org.eclipse.papyrus">
+            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_sABp0ftjEeaH-IN0Jh3K-w" key="nature" value="UML_Nature"/>
+          </eAnnotations>
+          <ownedEnd xmi:type="uml:Property" xmi:id="_sABp0_tjEeaH-IN0Jh3K-w" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_sABCwPtjEeaH-IN0Jh3K-w">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_vwcVgPtlEearV5GpA8x2gA"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vwhOAPtlEearV5GpA8x2gA" value="1"/>
+          </ownedEnd>
+        </nestedClassifier>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_mHYxkPtaEeaH-IN0Jh3K-w" name="CChart">
+        <generalization xmi:type="uml:Generalization" xmi:id="_05A9YPtbEeaH-IN0Jh3K-w">
+          <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
+        </generalization>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_JI9WkPteEeaH-IN0Jh3K-w" name="objChartBook">
+          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_89x60PeGEeaWmPNWR3QBWw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="__VyW4PteEeaH-IN0Jh3K-w" name="objChartSheet">
+          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_ykNogPeSEeaWmPNWR3QBWw"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_qBpAoPtaEeaH-IN0Jh3K-w" name="CBalance">
+        <generalization xmi:type="uml:Generalization" xmi:id="_1rrJYPtbEeaH-IN0Jh3K-w">
+          <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
+        </generalization>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_Fg51UPtfEeaH-IN0Jh3K-w" name="objBalanceBook">
+          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_89x60PeGEeaWmPNWR3QBWw"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_sWyTEPtaEeaH-IN0Jh3K-w" name="CItem">
+        <generalization xmi:type="uml:Generalization" xmi:id="_2mVa0PtbEeaH-IN0Jh3K-w">
+          <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
+        </generalization>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_O-XOQPtfEeaH-IN0Jh3K-w" name="objItemBook">
+          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_89x60PeGEeaWmPNWR3QBWw"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_SbxJQPtfEeaH-IN0Jh3K-w" name="objItemSheet">
+          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_ykNogPeSEeaWmPNWR3QBWw"/>
+        </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="__LOzEPtmEeapn4PSdHucTA" name="zzz">
+        <nestedClassifier xmi:type="uml:Association" xmi:id="_npQd4PtjEeaH-IN0Jh3K-w" name="aaaa" memberEnd="_npQd4_tjEeaH-IN0Jh3K-w _npRE8PtjEeaH-IN0Jh3K-w">
+          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_npQd4ftjEeaH-IN0Jh3K-w" source="org.eclipse.papyrus">
+            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_npQd4vtjEeaH-IN0Jh3K-w" key="nature" value="UML_Nature"/>
+          </eAnnotations>
+          <ownedEnd xmi:type="uml:Property" xmi:id="_npRE8PtjEeaH-IN0Jh3K-w" name="aaaa1" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_npQd4PtjEeaH-IN0Jh3K-w">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_u5pQYPtlEearV5GpA8x2gA"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_u5uv8PtlEearV5GpA8x2gA" value="1"/>
+          </ownedEnd>
+        </nestedClassifier>
+        <nestedClassifier xmi:type="uml:Association" xmi:id="_ZUh0APtjEeaH-IN0Jh3K-w" name="aaa" memberEnd="_ZUjCIftjEeaH-IN0Jh3K-w _ZUjCIvtjEeaH-IN0Jh3K-w">
+          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZUibEPtjEeaH-IN0Jh3K-w" source="org.eclipse.papyrus">
+            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ZUjCIPtjEeaH-IN0Jh3K-w" key="nature" value="UML_Nature"/>
+          </eAnnotations>
+          <ownedEnd xmi:type="uml:Property" xmi:id="_ZUjCIvtjEeaH-IN0Jh3K-w" name="aaa1" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_ZUh0APtjEeaH-IN0Jh3K-w">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_qQEdMPtlEearV5GpA8x2gA"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_qRO60PtlEearV5GpA8x2gA" value="1"/>
+          </ownedEnd>
+        </nestedClassifier>
+      </packagedElement>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_kR7GUPRrEeaappq_EqaKWA" name="コマンド"/>
     <packagedElement xmi:type="uml:Usage" xmi:id="_AD5YcPRsEeaappq_EqaKWA" client="_JgGpoPRrEeaappq_EqaKWA" supplier="_kR7GUPRrEeaappq_EqaKWA"/>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_89V-APtMEeaH-IN0Jh3K-w" name="InstanceSpecification1">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_9ZpfgPtMEeaH-IN0Jh3K-w" source="InstanceEnd" references="_ve12sPs6EeaH-IN0Jh3K-w"/>
+      <classifier xmi:type="uml:Association" href="ExcelObjectModel.uml#__iSzEPeTEeaycqgsZ8Ixow"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_OWg-YPtPEeaH-IN0Jh3K-w" name="InstanceSpecification2">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_O3BDYPtPEeaH-IN0Jh3K-w" source="InstanceEnd" references="_0j0bMPs0EeaH-IN0Jh3K-w"/>
+      <classifier xmi:type="uml:Association" href="ExcelObjectModel.uml#__iSzEPeTEeaycqgsZ8Ixow"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_HLpdsPtQEeaH-IN0Jh3K-w" name="InstanceSpecification4">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_I2OwMPtQEeaH-IN0Jh3K-w" source="InstanceEnd" references="_yKqYMPtEEeaH-IN0Jh3K-w"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_bw_KAPtQEeaH-IN0Jh3K-w" name="InstanceSpecification6">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_cOVNUPtQEeaH-IN0Jh3K-w" source="InstanceEnd" references="_o4u50PtEEeaH-IN0Jh3K-w"/>
+      <classifier xmi:type="uml:Association" href="ExcelObjectModel.uml#_Gos1EPeUEeaycqgsZ8Ixow"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_T2UAMPtVEeaH-IN0Jh3K-w" name="InstanceSpecification7">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UScikPtVEeaH-IN0Jh3K-w" source="InstanceEnd" references="_wxpZAPtTEeaH-IN0Jh3K-w _ve12sPs6EeaH-IN0Jh3K-w"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_WPIRsPtVEeaH-IN0Jh3K-w" name="InstanceSpecification8">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_WrHDEPtVEeaH-IN0Jh3K-w" source="InstanceEnd" references="_wxpZAPtTEeaH-IN0Jh3K-w _yKqYMPtEEeaH-IN0Jh3K-w"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_6y-CEPtVEeaH-IN0Jh3K-w" name="InstanceSpecification9">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_7Ns2QPtVEeaH-IN0Jh3K-w" source="InstanceEnd" references="_vbW7gPtTEeaH-IN0Jh3K-w _zMdNYPs5EeaH-IN0Jh3K-w"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_8TPiAPtVEeaH-IN0Jh3K-w" name="InstanceSpecification10">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8txh4PtVEeaH-IN0Jh3K-w" source="InstanceEnd" references="_rNgbAPtTEeaH-IN0Jh3K-w _0j0bMPs0EeaH-IN0Jh3K-w"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_9auugPtVEeaH-IN0Jh3K-w" name="InstanceSpecification11">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_9ycq8PtVEeaH-IN0Jh3K-w" source="InstanceEnd" references="_rNgbAPtTEeaH-IN0Jh3K-w _o4u50PtEEeaH-IN0Jh3K-w"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_usq3QPtYEeaH-IN0Jh3K-w" name="InstanceSpecification12">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_vDBhwPtYEeaH-IN0Jh3K-w" source="InstanceEnd" references="_8EK5UPtXEeaH-IN0Jh3K-w _wxpZAPtTEeaH-IN0Jh3K-w"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_wA-XwPtYEeaH-IN0Jh3K-w" name="InstanceSpecification13">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_wa6hwPtYEeaH-IN0Jh3K-w" source="InstanceEnd" references="_8EK5UPtXEeaH-IN0Jh3K-w _vbW7gPtTEeaH-IN0Jh3K-w"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_yB1cQPtYEeaH-IN0Jh3K-w" name="InstanceSpecification14">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_yYgP0PtYEeaH-IN0Jh3K-w" source="InstanceEnd" references="_8EK5UPtXEeaH-IN0Jh3K-w _rNgbAPtTEeaH-IN0Jh3K-w"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_zmQm8PtZEeaH-IN0Jh3K-w" name="InstanceSpecification15">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_0Dt_APtZEeaH-IN0Jh3K-w" source="InstanceEnd" references="_8EK5UPtXEeaH-IN0Jh3K-w _sq-24PtZEeaH-IN0Jh3K-w"/>
+    </packagedElement>
   </packagedElement>
   <packagedElement xmi:type="uml:Actor" xmi:id="_8h1QMOsFEeawNa5hkF0Rkg" name="ユーザ"/>
   <packagedElement xmi:type="uml:Actor" xmi:id="_ADgnMOsGEeawNa5hkF0Rkg" name="開発者">

@@ -63,6 +63,8 @@
         <body>Application オブジェクトでは、作業中のブックのすべてのワークシートを表す Sheets コレクションを返します。Workbook オブジェクトでは、指定されたブックのすべてのワークシートを表す Sheets コレクションを返します。値の取得のみ可能です。Sheets オブジェクトの値を使用します。</body>
       </ownedComment>
     </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Q6lKAPeTEeaWmPNWR3QBWw" name="Workbooks" type="_yZBFIPeSEeaWmPNWR3QBWw" aggregation="composite" association="_Q6jU0PeTEeaWmPNWR3QBWw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_T5R9gPeYEeaycqgsZ8Ixow" name="Windows" type="_Oe5_gPeYEeaycqgsZ8Ixow" aggregation="composite" association="_T5QIUPeYEeaycqgsZ8Ixow"/>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_aob-IPeNEeaWmPNWR3QBWw" name="Cells">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_ijP4kPeNEeaWmPNWR3QBWw" name="Row">
         <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
@@ -88,37 +90,53 @@
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_94DXcPeWEeaycqgsZ8Ixow" type="_1PYMEPeDEeaWmPNWR3QBWw" direction="return"/>
     </ownedOperation>
   </packagedElement>
-  <packagedElement xmi:type="uml:Class" xmi:id="_1PYMEPeDEeaWmPNWR3QBWw" name="Range"/>
-  <packagedElement xmi:type="uml:Class" xmi:id="__GKtMPeSEeaWmPNWR3QBWw" name="Sheets"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_1PYMEPeDEeaWmPNWR3QBWw" name="Range">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="__dInQveIEeaWmPNWR3QBWw" name="Worksheet" type="_M80xcPeHEeaWmPNWR3QBWw" association="__dIAMPeIEeaWmPNWR3QBWw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="__GKtMPeSEeaWmPNWR3QBWw" name="Sheets">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="__iXEgPeTEeaycqgsZ8Ixow" name="Parent" type="_89x60PeGEeaWmPNWR3QBWw" association="__iSzEPeTEeaycqgsZ8Ixow"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_GouDMfeUEeaycqgsZ8Ixow" name="Item" type="_M80xcPeHEeaWmPNWR3QBWw" aggregation="composite" association="_Gos1EPeUEeaycqgsZ8Ixow">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_L1qCIPeUEeaycqgsZ8Ixow" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_L1uTkPeUEeaycqgsZ8Ixow" value="*"/>
+    </ownedAttribute>
+  </packagedElement>
   <packagedElement xmi:type="uml:Class" xmi:id="_ykNogPeSEeaWmPNWR3QBWw" name="Worksheet"/>
-  <packagedElement xmi:type="uml:Class" xmi:id="_yZBFIPeSEeaWmPNWR3QBWw" name="Workbooks"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_yZBFIPeSEeaWmPNWR3QBWw" name="Workbooks">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_sTtUwPeHEeaWmPNWR3QBWw" name="Item" type="_89x60PeGEeaWmPNWR3QBWw" aggregation="composite" association="_sTrfkPeHEeaWmPNWR3QBWw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_-PC48PeHEeaWmPNWR3QBWw"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_-PGjUPeHEeaWmPNWR3QBWw" value="*"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Q6j74veTEeaWmPNWR3QBWw" name="Parent" type="_VS0QMPeAEeaWmPNWR3QBWw" association="_Q6jU0PeTEeaWmPNWR3QBWw"/>
+  </packagedElement>
   <packagedElement xmi:type="uml:Class" xmi:id="_89x60PeGEeaWmPNWR3QBWw" name="Workbook">
     <ownedAttribute xmi:type="uml:Property" xmi:id="_u_p4EfnAEeaFk6vfokShgg" name="Windows" type="_Oe5_gPeYEeaycqgsZ8Ixow" association="_u_oC4PnAEeaFk6vfokShgg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="__iXrkPeTEeaycqgsZ8Ixow" name="worksheets" type="__GKtMPeSEeaWmPNWR3QBWw" aggregation="composite" association="__iSzEPeTEeaycqgsZ8Ixow"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_sTsGoveHEeaWmPNWR3QBWw" name="Parent" type="_yZBFIPeSEeaWmPNWR3QBWw" association="_sTrfkPeHEeaWmPNWR3QBWw"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Class" xmi:id="_Oe5_gPeYEeaycqgsZ8Ixow" name="Windows"/>
-  <packagedElement xmi:type="uml:Class" xmi:id="_CspiIPeHEeaWmPNWR3QBWw" name="Window"/>
-  <packagedElement xmi:type="uml:Class" xmi:id="_M80xcPeHEeaWmPNWR3QBWw" name="Worksheet"/>
-  <packagedElement xmi:type="uml:Association" xmi:id="_sTrfkPeHEeaWmPNWR3QBWw" memberEnd="_sTsGoveHEeaWmPNWR3QBWw _sTtUwPeHEeaWmPNWR3QBWw">
+  <packagedElement xmi:type="uml:Class" xmi:id="_Oe5_gPeYEeaycqgsZ8Ixow" name="Windows">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_T5QvYfeYEeaycqgsZ8Ixow" name="Parent" type="_VS0QMPeAEeaWmPNWR3QBWw" association="_T5QIUPeYEeaycqgsZ8Ixow"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_G1JzIPeIEeaWmPNWR3QBWw" name="Item" type="_CspiIPeHEeaWmPNWR3QBWw" aggregation="composite" association="_G1H98PeIEeaWmPNWR3QBWw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_LaVOgPeIEeaWmPNWR3QBWw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_LaaHAPeIEeaWmPNWR3QBWw" value="*"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_CspiIPeHEeaWmPNWR3QBWw" name="Window">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_G1IlAfeIEeaWmPNWR3QBWw" name="Parent" type="_Oe5_gPeYEeaycqgsZ8Ixow" association="_G1H98PeIEeaWmPNWR3QBWw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_M80xcPeHEeaWmPNWR3QBWw" name="Worksheet">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_GouDMPeUEeaycqgsZ8Ixow" name="Parent" type="__GKtMPeSEeaWmPNWR3QBWw" association="_Gos1EPeUEeaycqgsZ8Ixow"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_sTrfkPeHEeaWmPNWR3QBWw" name="WorkbookLink" memberEnd="_sTsGoveHEeaWmPNWR3QBWw _sTtUwPeHEeaWmPNWR3QBWw">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_sTsGoPeHEeaWmPNWR3QBWw" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_sTsGofeHEeaWmPNWR3QBWw" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_sTtUwPeHEeaWmPNWR3QBWw" name="Item" type="_89x60PeGEeaWmPNWR3QBWw" aggregation="composite" association="_sTrfkPeHEeaWmPNWR3QBWw">
-      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_-PC48PeHEeaWmPNWR3QBWw"/>
-      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_-PGjUPeHEeaWmPNWR3QBWw" value="*"/>
-    </ownedEnd>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_sTsGoveHEeaWmPNWR3QBWw" name="Parent" type="_yZBFIPeSEeaWmPNWR3QBWw" association="_sTrfkPeHEeaWmPNWR3QBWw"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_G1H98PeIEeaWmPNWR3QBWw" memberEnd="_G1IlAfeIEeaWmPNWR3QBWw _G1JzIPeIEeaWmPNWR3QBWw">
+  <packagedElement xmi:type="uml:Association" xmi:id="_G1H98PeIEeaWmPNWR3QBWw" name="WindowLink" memberEnd="_G1IlAfeIEeaWmPNWR3QBWw _G1JzIPeIEeaWmPNWR3QBWw">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_G1H98feIEeaWmPNWR3QBWw" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_G1IlAPeIEeaWmPNWR3QBWw" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_G1JzIPeIEeaWmPNWR3QBWw" name="Item" type="_CspiIPeHEeaWmPNWR3QBWw" aggregation="composite" association="_G1H98PeIEeaWmPNWR3QBWw">
-      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_LaVOgPeIEeaWmPNWR3QBWw" value="1"/>
-      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_LaaHAPeIEeaWmPNWR3QBWw" value="*"/>
-    </ownedEnd>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_G1IlAfeIEeaWmPNWR3QBWw" name="Parent" type="_Oe5_gPeYEeaycqgsZ8Ixow" association="_G1H98PeIEeaWmPNWR3QBWw"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="__dIAMPeIEeaWmPNWR3QBWw" memberEnd="__dInQveIEeaWmPNWR3QBWw __dLDgPeIEeaWmPNWR3QBWw">
+  <packagedElement xmi:type="uml:Association" xmi:id="__dIAMPeIEeaWmPNWR3QBWw" name="RangeLink" memberEnd="__dInQveIEeaWmPNWR3QBWw __dLDgPeIEeaWmPNWR3QBWw">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="__dInQPeIEeaWmPNWR3QBWw" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="__dInQfeIEeaWmPNWR3QBWw" key="nature" value="UML_Nature"/>
     </eAnnotations>
@@ -126,7 +144,6 @@
       <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_DR-K0PeJEeaWmPNWR3QBWw"/>
       <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_DSCcQPeJEeaWmPNWR3QBWw" value="*"/>
     </ownedEnd>
-    <ownedEnd xmi:type="uml:Property" xmi:id="__dInQveIEeaWmPNWR3QBWw" name="Worksheet" type="_M80xcPeHEeaWmPNWR3QBWw" association="__dIAMPeIEeaWmPNWR3QBWw"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Enumeration" xmi:id="_SjVKIPeLEeaWmPNWR3QBWw" name="XlCalculation">
     <ownedComment xmi:type="uml:Comment" xmi:id="_vHd5APeLEeaWmPNWR3QBWw">
@@ -206,6 +223,10 @@
     <ownedAttribute xmi:type="uml:Property" xmi:id="_xTG7EPeUEeaycqgsZ8Ixow" name="Count"/>
     <ownedAttribute xmi:type="uml:Property" xmi:id="_zEyUEPeUEeaycqgsZ8Ixow" name="Creator"/>
     <ownedAttribute xmi:type="uml:Property" xmi:id="_0siVAPeUEeaycqgsZ8Ixow" name="Parent"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_jaoaQPeSEeaWmPNWR3QBWw" name="Item" type="_d-p5wPeSEeaWmPNWR3QBWw" aggregation="composite" association="_jalW8PeSEeaWmPNWR3QBWw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_my_dMPeSEeaWmPNWR3QBWw" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mzEVsPeSEeaWmPNWR3QBWw" value="*"/>
+    </ownedAttribute>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_rsssMPeUEeaycqgsZ8Ixow" name="Add"/>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_tHKfEPeUEeaycqgsZ8Ixow" name="Item"/>
   </packagedElement>
@@ -248,48 +269,33 @@
     <ownedAttribute xmi:type="uml:Property" xmi:id="_OjyxcPeWEeaycqgsZ8Ixow" name="ValidWorkbookParameter" isReadOnly="true">
       <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
     </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_jal-AfeSEeaWmPNWR3QBWw" name="Parent" type="_TMgl0PeSEeaWmPNWR3QBWw" association="_jalW8PeSEeaWmPNWR3QBWw"/>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_5o7WgPeUEeaycqgsZ8Ixow" name="Delete"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_jalW8PeSEeaWmPNWR3QBWw" memberEnd="_jal-AfeSEeaWmPNWR3QBWw _jaoaQPeSEeaWmPNWR3QBWw">
+  <packagedElement xmi:type="uml:Association" xmi:id="_jalW8PeSEeaWmPNWR3QBWw" name="NameLink" memberEnd="_jal-AfeSEeaWmPNWR3QBWw _jaoaQPeSEeaWmPNWR3QBWw">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_jalW8feSEeaWmPNWR3QBWw" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_jal-APeSEeaWmPNWR3QBWw" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_jaoaQPeSEeaWmPNWR3QBWw" name="Item" type="_d-p5wPeSEeaWmPNWR3QBWw" aggregation="composite" association="_jalW8PeSEeaWmPNWR3QBWw">
-      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_my_dMPeSEeaWmPNWR3QBWw" value="1"/>
-      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mzEVsPeSEeaWmPNWR3QBWw" value="*"/>
-    </ownedEnd>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_jal-AfeSEeaWmPNWR3QBWw" name="Parent" type="_TMgl0PeSEeaWmPNWR3QBWw" association="_jalW8PeSEeaWmPNWR3QBWw"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_Q6jU0PeTEeaWmPNWR3QBWw" memberEnd="_Q6j74veTEeaWmPNWR3QBWw _Q6lKAPeTEeaWmPNWR3QBWw">
+  <packagedElement xmi:type="uml:Association" xmi:id="_Q6jU0PeTEeaWmPNWR3QBWw" name="WorkbooksLink" memberEnd="_Q6j74veTEeaWmPNWR3QBWw _Q6lKAPeTEeaWmPNWR3QBWw">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Q6j74PeTEeaWmPNWR3QBWw" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Q6j74feTEeaWmPNWR3QBWw" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_Q6j74veTEeaWmPNWR3QBWw" name="Parent" type="_VS0QMPeAEeaWmPNWR3QBWw" association="_Q6jU0PeTEeaWmPNWR3QBWw"/>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_Q6lKAPeTEeaWmPNWR3QBWw" name="Workbooks" type="_yZBFIPeSEeaWmPNWR3QBWw" aggregation="composite" association="_Q6jU0PeTEeaWmPNWR3QBWw"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="__iSzEPeTEeaycqgsZ8Ixow" memberEnd="__iXEgPeTEeaycqgsZ8Ixow __iXrkPeTEeaycqgsZ8Ixow">
+  <packagedElement xmi:type="uml:Association" xmi:id="__iSzEPeTEeaycqgsZ8Ixow" name="SheetsLink" memberEnd="__iXEgPeTEeaycqgsZ8Ixow __iXrkPeTEeaycqgsZ8Ixow">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="__iV2YPeTEeaycqgsZ8Ixow" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="__iV2YfeTEeaycqgsZ8Ixow" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="__iXrkPeTEeaycqgsZ8Ixow" name="worksheets" type="__GKtMPeSEeaWmPNWR3QBWw" aggregation="composite" association="__iSzEPeTEeaycqgsZ8Ixow"/>
-    <ownedEnd xmi:type="uml:Property" xmi:id="__iXEgPeTEeaycqgsZ8Ixow" name="Parent" type="_89x60PeGEeaWmPNWR3QBWw" association="__iSzEPeTEeaycqgsZ8Ixow"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_Gos1EPeUEeaycqgsZ8Ixow" memberEnd="_GouDMPeUEeaycqgsZ8Ixow _GouDMfeUEeaycqgsZ8Ixow">
+  <packagedElement xmi:type="uml:Association" xmi:id="_Gos1EPeUEeaycqgsZ8Ixow" name="WorksheetLink" memberEnd="_GouDMPeUEeaycqgsZ8Ixow _GouDMfeUEeaycqgsZ8Ixow">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_GotcIPeUEeaycqgsZ8Ixow" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_GotcIfeUEeaycqgsZ8Ixow" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_GouDMfeUEeaycqgsZ8Ixow" name="Item" type="_M80xcPeHEeaWmPNWR3QBWw" aggregation="composite" association="_Gos1EPeUEeaycqgsZ8Ixow">
-      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_L1qCIPeUEeaycqgsZ8Ixow" value="1"/>
-      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_L1uTkPeUEeaycqgsZ8Ixow" value="*"/>
-    </ownedEnd>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_GouDMPeUEeaycqgsZ8Ixow" name="Parent" type="__GKtMPeSEeaWmPNWR3QBWw" association="_Gos1EPeUEeaycqgsZ8Ixow"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_T5QIUPeYEeaycqgsZ8Ixow" memberEnd="_T5QvYfeYEeaycqgsZ8Ixow _T5R9gPeYEeaycqgsZ8Ixow">
+  <packagedElement xmi:type="uml:Association" xmi:id="_T5QIUPeYEeaycqgsZ8Ixow" name="WindowsLink" memberEnd="_T5QvYfeYEeaycqgsZ8Ixow _T5R9gPeYEeaycqgsZ8Ixow">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_T5QIUfeYEeaycqgsZ8Ixow" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_T5QvYPeYEeaycqgsZ8Ixow" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_T5R9gPeYEeaycqgsZ8Ixow" name="Windows" type="_Oe5_gPeYEeaycqgsZ8Ixow" aggregation="composite" association="_T5QIUPeYEeaycqgsZ8Ixow"/>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_T5QvYfeYEeaycqgsZ8Ixow" name="Parent" type="_VS0QMPeAEeaWmPNWR3QBWw" association="_T5QIUPeYEeaycqgsZ8Ixow"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Association" xmi:id="_u_oC4PnAEeaFk6vfokShgg" memberEnd="_u_p4EfnAEeaFk6vfokShgg _u_qfIPnAEeaFk6vfokShgg">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_u_pRAPnAEeaFk6vfokShgg" source="org.eclipse.papyrus">
