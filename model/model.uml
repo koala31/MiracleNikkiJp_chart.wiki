@@ -279,6 +279,8 @@
           <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_VS0QMPeAEeaWmPNWR3QBWw"/>
         </ownedAttribute>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_sABp0vtjEeaH-IN0Jh3K-w" name="objItem" type="_sWyTEPtaEeaH-IN0Jh3K-w" aggregation="composite" association="_sABCwPtjEeaH-IN0Jh3K-w"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_EvFjkvtvEea_pfFQemxIDA" name="objChart" type="_mHYxkPtaEeaH-IN0Jh3K-w" aggregation="composite" association="_EvE8gPtvEea_pfFQemxIDA"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_TOz8gvtvEea_pfFQemxIDA" name="objBalance" type="_qBpAoPtaEeaH-IN0Jh3K-w" aggregation="composite" association="_TOzVcPtvEea_pfFQemxIDA"/>
         <nestedClassifier xmi:type="uml:Association" xmi:id="_sABCwPtjEeaH-IN0Jh3K-w" memberEnd="_sABp0vtjEeaH-IN0Jh3K-w _sABp0_tjEeaH-IN0Jh3K-w">
           <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_sABp0PtjEeaH-IN0Jh3K-w" source="org.eclipse.papyrus">
             <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_sABp0ftjEeaH-IN0Jh3K-w" key="nature" value="UML_Nature"/>
@@ -286,6 +288,24 @@
           <ownedEnd xmi:type="uml:Property" xmi:id="_sABp0_tjEeaH-IN0Jh3K-w" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_sABCwPtjEeaH-IN0Jh3K-w">
             <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_vwcVgPtlEearV5GpA8x2gA"/>
             <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vwhOAPtlEearV5GpA8x2gA" value="1"/>
+          </ownedEnd>
+        </nestedClassifier>
+        <nestedClassifier xmi:type="uml:Association" xmi:id="_EvE8gPtvEea_pfFQemxIDA" memberEnd="_EvFjkvtvEea_pfFQemxIDA _EvGKoPtvEea_pfFQemxIDA">
+          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_EvFjkPtvEea_pfFQemxIDA" source="org.eclipse.papyrus">
+            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_EvFjkftvEea_pfFQemxIDA" key="nature" value="UML_Nature"/>
+          </eAnnotations>
+          <ownedEnd xmi:type="uml:Property" xmi:id="_EvGKoPtvEea_pfFQemxIDA" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_EvE8gPtvEea_pfFQemxIDA">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_K7yWYPtvEea_pfFQemxIDA"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_K8VwAPtvEea_pfFQemxIDA" value="1"/>
+          </ownedEnd>
+        </nestedClassifier>
+        <nestedClassifier xmi:type="uml:Association" xmi:id="_TOzVcPtvEea_pfFQemxIDA" memberEnd="_TOz8gvtvEea_pfFQemxIDA _TO0jkPtvEea_pfFQemxIDA">
+          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_TOz8gPtvEea_pfFQemxIDA" source="org.eclipse.papyrus">
+            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_TOz8gftvEea_pfFQemxIDA" key="nature" value="UML_Nature"/>
+          </eAnnotations>
+          <ownedEnd xmi:type="uml:Property" xmi:id="_TO0jkPtvEea_pfFQemxIDA" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_TOzVcPtvEea_pfFQemxIDA">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XahvAPtvEea_pfFQemxIDA"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XayNsPtvEea_pfFQemxIDA" value="1"/>
           </ownedEnd>
         </nestedClassifier>
       </packagedElement>
