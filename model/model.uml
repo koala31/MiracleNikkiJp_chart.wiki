@@ -365,7 +365,10 @@
           <ownedParameter xmi:type="uml:Parameter" xmi:id="_JqMqIP3JEeapYq6Q7OdIZQ" name="pathname">
             <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
           </ownedParameter>
-          <ownedParameter xmi:type="uml:Parameter" xmi:id="_QWF6YP3JEeapYq6Q7OdIZQ" type="_4VD0AP2sEeaF6OxKgFyaSQ" direction="return"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_F51X4AAvEeezToKSYx3tNA" name="obj" type="_4VD0AP2sEeaF6OxKgFyaSQ" direction="out"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_QWF6YP3JEeapYq6Q7OdIZQ" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
         </ownedOperation>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_48w58P28EeaF6OxKgFyaSQ" name="NewBook">
           <ownedParameter xmi:type="uml:Parameter" xmi:id="_TTMksP3JEeapYq6Q7OdIZQ" type="_4VD0AP2sEeaF6OxKgFyaSQ" direction="return"/>
@@ -386,10 +389,10 @@
           </ownedParameter>
         </ownedOperation>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_uhQDgAAQEeezToKSYx3tNA" name="addChild" visibility="private">
-          <ownedParameter xmi:type="uml:Parameter" xmi:id="_02hjgAAQEeezToKSYx3tNA" name="obj">
-            <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_89x60PeGEeaWmPNWR3QBWw"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_02hjgAAQEeezToKSYx3tNA" name="obj" type="_4VD0AP2sEeaF6OxKgFyaSQ"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_4wKukAAQEeezToKSYx3tNA" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
           </ownedParameter>
-          <ownedParameter xmi:type="uml:Parameter" xmi:id="_4wKukAAQEeezToKSYx3tNA" type="_4VD0AP2sEeaF6OxKgFyaSQ" direction="return"/>
         </ownedOperation>
         <nestedClassifier xmi:type="uml:Association" xmi:id="_OzWLsP29EeaF6OxKgFyaSQ" memberEnd="_O0I14P29EeaF6OxKgFyaSQ _O0I14f29EeaF6OxKgFyaSQ">
           <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_O0HnwP29EeaF6OxKgFyaSQ" source="org.eclipse.papyrus">
@@ -428,7 +431,10 @@
           <ownedParameter xmi:type="uml:Parameter" xmi:id="_hYd2QP3JEeapYq6Q7OdIZQ" name="sheetname">
             <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
           </ownedParameter>
-          <ownedParameter xmi:type="uml:Parameter" xmi:id="_mQi_gP3JEeapYq6Q7OdIZQ" type="_5xIwcP2sEeaF6OxKgFyaSQ" direction="return"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_e_ZuIAAvEeezToKSYx3tNA" name="obj" type="_5xIwcP2sEeaF6OxKgFyaSQ" direction="out"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_mQi_gP3JEeapYq6Q7OdIZQ" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
         </ownedOperation>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_zF_T0P28EeaF6OxKgFyaSQ" name="NewSheet">
           <ownedParameter xmi:type="uml:Parameter" xmi:id="_mj1xEP6cEeaI4KACpp9ulQ" type="_5xIwcP2sEeaF6OxKgFyaSQ" direction="return"/>
@@ -444,10 +450,10 @@
           </ownedParameter>
         </ownedOperation>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_9oF04AASEeezToKSYx3tNA" name="addChild" visibility="private">
-          <ownedParameter xmi:type="uml:Parameter" xmi:id="_HNWe8AATEeezToKSYx3tNA" name="obj">
-            <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_ykNogPeSEeaWmPNWR3QBWw"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_HNWe8AATEeezToKSYx3tNA" name="obj" type="_5xIwcP2sEeaF6OxKgFyaSQ"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Lx0IoAATEeezToKSYx3tNA" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
           </ownedParameter>
-          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Lx0IoAATEeezToKSYx3tNA" type="_5xIwcP2sEeaF6OxKgFyaSQ" direction="return"/>
         </ownedOperation>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_Tc9PYAATEeezToKSYx3tNA" name="deleteChilds" visibility="private">
           <ownedParameter xmi:type="uml:Parameter" xmi:id="_YBCekAATEeezToKSYx3tNA" direction="return">
