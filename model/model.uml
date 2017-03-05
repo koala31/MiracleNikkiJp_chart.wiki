@@ -275,71 +275,95 @@
         <generalization xmi:type="uml:Generalization" xmi:id="_zn1pYPtbEeaH-IN0Jh3K-w">
           <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
         </generalization>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_0flpYPteEeaH-IN0Jh3K-w" name="objApp">
-          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_VS0QMPeAEeaWmPNWR3QBWw"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_0flpYPteEeaH-IN0Jh3K-w" name="objExApplication" type="_q3mwYP2sEeaF6OxKgFyaSQ"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_sABp0vtjEeaH-IN0Jh3K-w" name="objItem" type="_sWyTEPtaEeaH-IN0Jh3K-w" association="_sABCwPtjEeaH-IN0Jh3K-w">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_36C1QADIEeel7-djReNT2w"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_36dE8ADIEeel7-djReNT2w" value="1"/>
         </ownedAttribute>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_sABp0vtjEeaH-IN0Jh3K-w" name="objItem" type="_sWyTEPtaEeaH-IN0Jh3K-w" aggregation="composite" association="_sABCwPtjEeaH-IN0Jh3K-w"/>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_EvFjkvtvEea_pfFQemxIDA" name="objChart" type="_mHYxkPtaEeaH-IN0Jh3K-w" aggregation="composite" association="_EvE8gPtvEea_pfFQemxIDA"/>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_TOz8gvtvEea_pfFQemxIDA" name="objBalance" type="_qBpAoPtaEeaH-IN0Jh3K-w" aggregation="composite" association="_TOzVcPtvEea_pfFQemxIDA"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_EvFjkvtvEea_pfFQemxIDA" name="objChart" type="_mHYxkPtaEeaH-IN0Jh3K-w" association="_EvE8gPtvEea_pfFQemxIDA">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1JNFUADIEeel7-djReNT2w"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_1Jn8EADIEeel7-djReNT2w" value="1"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_TOz8gvtvEea_pfFQemxIDA" name="objBalance" type="_qBpAoPtaEeaH-IN0Jh3K-w" association="_TOzVcPtvEea_pfFQemxIDA">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_27zrYADIEeel7-djReNT2w"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_273VwADIEeel7-djReNT2w" value="1"/>
+        </ownedAttribute>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_2waeQADJEeel7-djReNT2w" name="CmdSetup">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_HHW3gADKEeel7-djReNT2w" name="command">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_MN3eUADKEeel7-djReNT2w" direction="return">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_UbesEADiEeel7-djReNT2w" name="FileBackup" visibility="private">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_w4zoUADiEeel7-djReNT2w" name="filename">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_zyLpMADiEeel7-djReNT2w" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_7ENFUADiEeel7-djReNT2w" name="DateTimeString">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_DlTjsADjEeel7-djReNT2w" name="timevalue">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_bB97gPaoEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Fo8PYADjEeel7-djReNT2w" direction="return">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
         <nestedClassifier xmi:type="uml:Association" xmi:id="_sABCwPtjEeaH-IN0Jh3K-w" memberEnd="_sABp0vtjEeaH-IN0Jh3K-w _sABp0_tjEeaH-IN0Jh3K-w">
           <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_sABp0PtjEeaH-IN0Jh3K-w" source="org.eclipse.papyrus">
             <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_sABp0ftjEeaH-IN0Jh3K-w" key="nature" value="UML_Nature"/>
           </eAnnotations>
-          <ownedEnd xmi:type="uml:Property" xmi:id="_sABp0_tjEeaH-IN0Jh3K-w" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_sABCwPtjEeaH-IN0Jh3K-w">
-            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_vwcVgPtlEearV5GpA8x2gA"/>
-            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vwhOAPtlEearV5GpA8x2gA" value="1"/>
-          </ownedEnd>
         </nestedClassifier>
         <nestedClassifier xmi:type="uml:Association" xmi:id="_EvE8gPtvEea_pfFQemxIDA" memberEnd="_EvFjkvtvEea_pfFQemxIDA _EvGKoPtvEea_pfFQemxIDA">
           <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_EvFjkPtvEea_pfFQemxIDA" source="org.eclipse.papyrus">
             <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_EvFjkftvEea_pfFQemxIDA" key="nature" value="UML_Nature"/>
           </eAnnotations>
-          <ownedEnd xmi:type="uml:Property" xmi:id="_EvGKoPtvEea_pfFQemxIDA" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_EvE8gPtvEea_pfFQemxIDA">
-            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_K7yWYPtvEea_pfFQemxIDA"/>
-            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_K8VwAPtvEea_pfFQemxIDA" value="1"/>
-          </ownedEnd>
         </nestedClassifier>
         <nestedClassifier xmi:type="uml:Association" xmi:id="_TOzVcPtvEea_pfFQemxIDA" memberEnd="_TOz8gvtvEea_pfFQemxIDA _TO0jkPtvEea_pfFQemxIDA">
           <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_TOz8gPtvEea_pfFQemxIDA" source="org.eclipse.papyrus">
             <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_TOz8gftvEea_pfFQemxIDA" key="nature" value="UML_Nature"/>
           </eAnnotations>
-          <ownedEnd xmi:type="uml:Property" xmi:id="_TO0jkPtvEea_pfFQemxIDA" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_TOzVcPtvEea_pfFQemxIDA">
-            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XahvAPtvEea_pfFQemxIDA"/>
-            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XayNsPtvEea_pfFQemxIDA" value="1"/>
-          </ownedEnd>
         </nestedClassifier>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_mHYxkPtaEeaH-IN0Jh3K-w" name="CChart">
         <generalization xmi:type="uml:Generalization" xmi:id="_05A9YPtbEeaH-IN0Jh3K-w">
           <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
         </generalization>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_JI9WkPteEeaH-IN0Jh3K-w" name="objChartBook">
-          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_89x60PeGEeaWmPNWR3QBWw"/>
-        </ownedAttribute>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="__VyW4PteEeaH-IN0Jh3K-w" name="objChartSheet">
-          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_ykNogPeSEeaWmPNWR3QBWw"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_JI9WkPteEeaH-IN0Jh3K-w" name="objChartBook" type="_4VD0AP2sEeaF6OxKgFyaSQ"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="__VyW4PteEeaH-IN0Jh3K-w" name="objChartSheet" type="_5xIwcP2sEeaF6OxKgFyaSQ"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_EvGKoPtvEea_pfFQemxIDA" name="objMain" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_EvE8gPtvEea_pfFQemxIDA">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_K7yWYPtvEea_pfFQemxIDA" value="1"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_K8VwAPtvEea_pfFQemxIDA" value="1"/>
         </ownedAttribute>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_qBpAoPtaEeaH-IN0Jh3K-w" name="CBalance">
         <generalization xmi:type="uml:Generalization" xmi:id="_1rrJYPtbEeaH-IN0Jh3K-w">
           <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
         </generalization>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_Fg51UPtfEeaH-IN0Jh3K-w" name="objBalanceBook">
-          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_89x60PeGEeaWmPNWR3QBWw"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_Fg51UPtfEeaH-IN0Jh3K-w" name="objBalanceBook" type="_4VD0AP2sEeaF6OxKgFyaSQ"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_TO0jkPtvEea_pfFQemxIDA" name="objMain" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_TOzVcPtvEea_pfFQemxIDA">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XahvAPtvEea_pfFQemxIDA" value="1"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XayNsPtvEea_pfFQemxIDA" value="1"/>
         </ownedAttribute>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_sWyTEPtaEeaH-IN0Jh3K-w" name="CItem">
         <generalization xmi:type="uml:Generalization" xmi:id="_2mVa0PtbEeaH-IN0Jh3K-w">
           <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
         </generalization>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_O-XOQPtfEeaH-IN0Jh3K-w" name="objItemBook">
-          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_89x60PeGEeaWmPNWR3QBWw"/>
-        </ownedAttribute>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_SbxJQPtfEeaH-IN0Jh3K-w" name="objItemSheet">
-          <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_ykNogPeSEeaWmPNWR3QBWw"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_O-XOQPtfEeaH-IN0Jh3K-w" name="objItemBook" type="_4VD0AP2sEeaF6OxKgFyaSQ"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_SbxJQPtfEeaH-IN0Jh3K-w" name="objItemSheet" type="_5xIwcP2sEeaF6OxKgFyaSQ"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_sABp0_tjEeaH-IN0Jh3K-w" name="objMain" type="_em0jIPtaEeaH-IN0Jh3K-w" association="_sABCwPtjEeaH-IN0Jh3K-w">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_vwcVgPtlEearV5GpA8x2gA" value="1"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vwhOAPtlEearV5GpA8x2gA" value="1"/>
         </ownedAttribute>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_q3mwYP2sEeaF6OxKgFyaSQ" name="CExApplication">
+        <generalization xmi:type="uml:Generalization" xmi:id="_Xmx1IAC7Eeel7-djReNT2w">
+          <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
+        </generalization>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_O0I14P29EeaF6OxKgFyaSQ" name="m_objExWrokbooks" visibility="private" type="_4VD0AP2sEeaF6OxKgFyaSQ" association="_OzWLsP29EeaF6OxKgFyaSQ">
           <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_9pvJ8P29EeapYq6Q7OdIZQ" value="1"/>
           <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_9qZRQP29EeapYq6Q7OdIZQ" value="*"/>
@@ -409,6 +433,9 @@
         </ownedReception>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_4VD0AP2sEeaF6OxKgFyaSQ" name="CExWorkbook">
+        <generalization xmi:type="uml:Generalization" xmi:id="_eq274AC7Eeel7-djReNT2w">
+          <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
+        </generalization>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_ZZJG0P6bEeaI4KACpp9ulQ" name="objExApplication" type="_q3mwYP2sEeaF6OxKgFyaSQ"/>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_O0I14f29EeaF6OxKgFyaSQ" name="m_objExApplication" visibility="private" type="_q3mwYP2sEeaF6OxKgFyaSQ" association="_OzWLsP29EeaF6OxKgFyaSQ"/>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_PnEHof29EeaF6OxKgFyaSQ" name="m_objExWorksheets" visibility="private" type="_5xIwcP2sEeaF6OxKgFyaSQ" association="_PnDgkP29EeaF6OxKgFyaSQ">
@@ -468,6 +495,9 @@
         <nestedClassifier xmi:type="uml:Signal" xmi:id="_R-qqkP6hEeaI4KACpp9ulQ" name="BookClosed"/>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_5xIwcP2sEeaF6OxKgFyaSQ" name="CExWorksheet">
+        <generalization xmi:type="uml:Generalization" xmi:id="_gW5m8AC7Eeel7-djReNT2w">
+          <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
+        </generalization>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_3GbMwAAUEeezToKSYx3tNA" name="objExWorkbook" type="_4VD0AP2sEeaF6OxKgFyaSQ"/>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_PnEHov29EeaF6OxKgFyaSQ" name="m_objExWorkbook" visibility="private" type="_4VD0AP2sEeaF6OxKgFyaSQ" association="_PnDgkP29EeaF6OxKgFyaSQ"/>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_zUbg0P2uEeaF6OxKgFyaSQ" name="objComWorksheet">
