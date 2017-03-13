@@ -338,6 +338,10 @@
           <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_K7yWYPtvEea_pfFQemxIDA" value="1"/>
           <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_K8VwAPtvEea_pfFQemxIDA" value="1"/>
         </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_ddtvEAP3EeeYsPThxb0AyQ" name="Saved">
+          <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_cCykAAQJEeeYsPThxb0AyQ" name="objMyItems" type="_1JZeEAPzEeeYsPThxb0AyQ" association="_cCnk4AQJEeeYsPThxb0AyQ"/>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_qBpAoPtaEeaH-IN0Jh3K-w" name="CBalance">
         <generalization xmi:type="uml:Generalization" xmi:id="_1rrJYPtbEeaH-IN0Jh3K-w">
@@ -559,6 +563,81 @@
             <type xmi:type="uml:Class" href="ExcelObjectModel.uml#_1PYMEPeDEeaWmPNWR3QBWw"/>
           </ownedParameter>
         </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_MuL2QAbiEeeEW-GQfLmj0Q" name="GetCellValue">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_KML-IAbjEeeEW-GQfLmj0Q" name="row">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_MdyNUAbjEeeEW-GQfLmj0Q" name="column">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Q8fNQAbjEeeEW-GQfLmj0Q" direction="return">
+            <type xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_XH5zUPagEeaZrp-2BEdnyw"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_VTQZMAbjEeeEW-GQfLmj0Q" name="LetCellValue">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_hPe6oAbjEeeEW-GQfLmj0Q" name="row">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_jD0mEAbjEeeEW-GQfLmj0Q" name="column">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_mOH-4AbjEeeEW-GQfLmj0Q" name="val">
+            <type xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_XH5zUPagEeaZrp-2BEdnyw"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_nuOfsAbjEeeEW-GQfLmj0Q" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_2zenkAbjEeeEW-GQfLmj0Q" name="GetCellText">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_D1nBIAbkEeeEW-GQfLmj0Q" name="row">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Fwk5AAbkEeeEW-GQfLmj0Q" name="column">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_IODoEAbkEeeEW-GQfLmj0Q" direction="return">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_1JZeEAPzEeeYsPThxb0AyQ" name="CNumbers">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_O1S0gAP0EeeYsPThxb0AyQ" name="Saved">
+          <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_7U-_IAQKEeeYsPThxb0AyQ" name="strFilename">
+          <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_LG0-sAP0EeeYsPThxb0AyQ" name="Create">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_LquegAQLEeeYsPThxb0AyQ" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_L6hsgAP0EeeYsPThxb0AyQ" name="Open">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_WfeagAQLEeeYsPThxb0AyQ" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_NFOlEAP0EeeYsPThxb0AyQ" name="Close">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_a8pwcAQLEeeYsPThxb0AyQ" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_wa_WwAQKEeeYsPThxb0AyQ" name="Append">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_e89kMAQLEeeYsPThxb0AyQ" name="number">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_kA1twAQLEeeYsPThxb0AyQ" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_xtYywAQKEeeYsPThxb0AyQ" name="Find">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_oIT5cAQLEeeYsPThxb0AyQ" name="number">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_p1TmwAQLEeeYsPThxb0AyQ" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
       </packagedElement>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_kR7GUPRrEeaappq_EqaKWA" name="コマンド"/>
@@ -604,6 +683,12 @@
     </packagedElement>
     <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_zmQm8PtZEeaH-IN0Jh3K-w" name="InstanceSpecification15">
       <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_0Dt_APtZEeaH-IN0Jh3K-w" source="InstanceEnd" references="_8EK5UPtXEeaH-IN0Jh3K-w _sq-24PtZEeaH-IN0Jh3K-w"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_cCnk4AQJEeeYsPThxb0AyQ" memberEnd="_cCykAAQJEeeYsPThxb0AyQ _cCzLEAQJEeeYsPThxb0AyQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_cCwu0AQJEeeYsPThxb0AyQ" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_cCxV4AQJEeeYsPThxb0AyQ" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_cCzLEAQJEeeYsPThxb0AyQ" type="_mHYxkPtaEeaH-IN0Jh3K-w" association="_cCnk4AQJEeeYsPThxb0AyQ"/>
     </packagedElement>
   </packagedElement>
   <packagedElement xmi:type="uml:Actor" xmi:id="_8h1QMOsFEeawNa5hkF0Rkg" name="ユーザ"/>
