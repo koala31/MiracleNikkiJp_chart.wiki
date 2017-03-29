@@ -342,6 +342,7 @@
           <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
         </ownedAttribute>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_cCykAAQJEeeYsPThxb0AyQ" name="objMyItems" type="_1JZeEAPzEeeYsPThxb0AyQ" association="_cCnk4AQJEeeYsPThxb0AyQ"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="__2GRwBIfEeemX8eEMcJ_Og" name="MarkAsSaved"/>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_qBpAoPtaEeaH-IN0Jh3K-w" name="CBalance">
         <generalization xmi:type="uml:Generalization" xmi:id="_1rrJYPtbEeaH-IN0Jh3K-w">
@@ -352,6 +353,7 @@
           <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XahvAPtvEea_pfFQemxIDA" value="1"/>
           <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XayNsPtvEea_pfFQemxIDA" value="1"/>
         </ownedAttribute>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_BHBuIBIgEeemX8eEMcJ_Og" name="MarkAsSaved"/>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_sWyTEPtaEeaH-IN0Jh3K-w" name="CItem">
         <generalization xmi:type="uml:Generalization" xmi:id="_2mVa0PtbEeaH-IN0Jh3K-w">
@@ -394,6 +396,8 @@
             <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
           </ownedParameter>
         </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_D06QsBIgEeemX8eEMcJ_Og" name="MarkAsSaved"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_uv5uYBSnEeePxLYfwQWASg" name="AllClear"/>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_q3mwYP2sEeaF6OxKgFyaSQ" name="CExApplication">
         <generalization xmi:type="uml:Generalization" xmi:id="_Xmx1IAC7Eeel7-djReNT2w">
@@ -522,6 +526,7 @@
             <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
           </ownedParameter>
         </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_2Elf8BIVEeemX8eEMcJ_Og" name="MarkAsSaved"/>
         <nestedClassifier xmi:type="uml:Association" xmi:id="_PnDgkP29EeaF6OxKgFyaSQ" memberEnd="_PnEHof29EeaF6OxKgFyaSQ _PnEHov29EeaF6OxKgFyaSQ">
           <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_PnDgkf29EeaF6OxKgFyaSQ" source="org.eclipse.papyrus">
             <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_PnEHoP29EeaF6OxKgFyaSQ" key="nature" value="UML_Nature"/>

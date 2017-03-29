@@ -3013,6 +3013,10 @@
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mHeRJvtaEeaH-IN0Jh3K-w"/>
       </children>
       <children xmi:type="notation:BasicCompartment" xmi:id="_mHeRJ_taEeaH-IN0Jh3K-w" type="Class_OperationCompartment">
+        <children xmi:type="notation:Shape" xmi:id="__2esQBIfEeemX8eEMcJ_Og" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="model.uml#__2GRwBIfEeemX8eEMcJ_Og"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="__2esQRIfEeemX8eEMcJ_Og"/>
+        </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_mHeRKPtaEeaH-IN0Jh3K-w"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_mHeRKftaEeaH-IN0Jh3K-w"/>
         <styles xmi:type="notation:FilteringStyle" xmi:id="_mHeRKvtaEeaH-IN0Jh3K-w"/>
@@ -3043,6 +3047,10 @@
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qBugN_taEeaH-IN0Jh3K-w"/>
       </children>
       <children xmi:type="notation:BasicCompartment" xmi:id="_qBugOPtaEeaH-IN0Jh3K-w" type="Class_OperationCompartment">
+        <children xmi:type="notation:Shape" xmi:id="_BHQ-sBIgEeemX8eEMcJ_Og" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="model.uml#_BHBuIBIgEeemX8eEMcJ_Og"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_BHQ-sRIgEeemX8eEMcJ_Og"/>
+        </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_qBugOftaEeaH-IN0Jh3K-w"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_qBugOvtaEeaH-IN0Jh3K-w"/>
         <styles xmi:type="notation:FilteringStyle" xmi:id="_qBugO_taEeaH-IN0Jh3K-w"/>
@@ -3100,6 +3108,14 @@
         <children xmi:type="notation:Shape" xmi:id="_Fmxm8AG5Eeel7-djReNT2w" type="Operation_ClassOperationLabel">
           <element xmi:type="uml:Operation" href="model.uml#_FmodAAG5Eeel7-djReNT2w"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_Fmxm8QG5Eeel7-djReNT2w"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_D1JhQBIgEeemX8eEMcJ_Og" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="model.uml#_D06QsBIgEeemX8eEMcJ_Og"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_D1JhQRIgEeemX8eEMcJ_Og"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_uykn4BSnEeePxLYfwQWASg" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="model.uml#_uv5uYBSnEeePxLYfwQWASg"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_uykn4RSnEeePxLYfwQWASg"/>
         </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_sW4ZuftaEeaH-IN0Jh3K-w"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_sW4ZuvtaEeaH-IN0Jh3K-w"/>
@@ -3711,6 +3727,10 @@
         <children xmi:type="notation:Shape" xmi:id="_Y8cW4AATEeezToKSYx3tNA" type="Operation_ClassOperationLabel">
           <element xmi:type="uml:Operation" href="model.uml#_Tc9PYAATEeezToKSYx3tNA"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_Y8cW4QATEeezToKSYx3tNA"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_2G07oBIVEeemX8eEMcJ_Og" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="model.uml#_2Elf8BIVEeemX8eEMcJ_Og"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_2G07oRIVEeemX8eEMcJ_Og"/>
         </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_4VGQSf2sEeaF6OxKgFyaSQ"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_4VGQSv2sEeaF6OxKgFyaSQ"/>
