@@ -289,8 +289,8 @@
           <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_273VwADIEeel7-djReNT2w" value="1"/>
         </ownedAttribute>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_2waeQADJEeel7-djReNT2w" name="CmdSetup">
-          <ownedParameter xmi:type="uml:Parameter" xmi:id="_HHW3gADKEeel7-djReNT2w" name="command">
-            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_HHW3gADKEeel7-djReNT2w" name="status" direction="out">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
           </ownedParameter>
           <ownedParameter xmi:type="uml:Parameter" xmi:id="_MN3eUADKEeel7-djReNT2w" direction="return">
             <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
@@ -310,6 +310,32 @@
           </ownedParameter>
           <ownedParameter xmi:type="uml:Parameter" xmi:id="_Fo8PYADjEeel7-djReNT2w" direction="return">
             <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_H7VYkBYHEee2NulXX9c5Zg" name="CmdRelease">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_e_7VkBYHEee2NulXX9c5Zg" name="status" direction="out">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_g-2gYBYHEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_nJdMABYIEee2NulXX9c5Zg" name="CmdRun">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_q3argBYIEee2NulXX9c5Zg" name="status" direction="out">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_tHpBsBYIEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Aaub8BYJEee2NulXX9c5Zg" name="CreateRunShortCut">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_SM8q8BYKEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_DsIiUBYJEee2NulXX9c5Zg" name="Poll">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_KFbxQBYKEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
           </ownedParameter>
         </ownedOperation>
         <nestedClassifier xmi:type="uml:Association" xmi:id="_sABCwPtjEeaH-IN0Jh3K-w" memberEnd="_sABp0vtjEeaH-IN0Jh3K-w _sABp0_tjEeaH-IN0Jh3K-w">
@@ -342,7 +368,64 @@
           <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
         </ownedAttribute>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_cCykAAQJEeeYsPThxb0AyQ" name="objMyItems" type="_1JZeEAPzEeeYsPThxb0AyQ" association="_cCnk4AQJEeeYsPThxb0AyQ"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_Wikc0BYJEee2NulXX9c5Zg" name="strFilename" isReadOnly="true">
+          <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_kPjxQBYJEee2NulXX9c5Zg" name="Saved">
+          <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
         <ownedOperation xmi:type="uml:Operation" xmi:id="__2GRwBIfEeemX8eEMcJ_Og" name="MarkAsSaved"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_5Q1LoBYJEee2NulXX9c5Zg" name="OpenXml">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_ZdaA0BYKEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_7T-vIBYJEee2NulXX9c5Zg" name="OpenXlsx">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_bVb5cBYKEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="__tWjIBYJEee2NulXX9c5Zg" name="open" visibility="private">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_EjvDQBYKEee2NulXX9c5Zg" name="filename">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_dHyA0BYKEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_gKvbgBYKEee2NulXX9c5Zg" name="SaveXlsx">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_jjIToBYKEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_lZ0IcBYKEee2NulXX9c5Zg" name="SaveXmlTo">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_oQYF4BYKEee2NulXX9c5Zg" name="dirname">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_p1SOMBYKEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_unagcBYKEee2NulXX9c5Zg" name="Close">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_xL0W4BYKEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_n8bZsBYLEee2NulXX9c5Zg" name="MyItemsCreate">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_rHEwwBYLEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_tIYhMBYLEee2NulXX9c5Zg" name="MyItemsRead">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_wFVagBYLEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_2kUfEBYqEee2NulXX9c5Zg" name="XmlFileForming" visibility="private">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_7uMi8BYqEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_qBpAoPtaEeaH-IN0Jh3K-w" name="CBalance">
         <generalization xmi:type="uml:Generalization" xmi:id="_1rrJYPtbEeaH-IN0Jh3K-w">
@@ -353,7 +436,54 @@
           <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XahvAPtvEea_pfFQemxIDA" value="1"/>
           <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XayNsPtvEea_pfFQemxIDA" value="1"/>
         </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_7_EooBYLEee2NulXX9c5Zg" name="strFilename">
+          <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="__rWGEBYLEee2NulXX9c5Zg" name="Saved">
+          <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_BHBuIBIgEeemX8eEMcJ_Og" name="MarkAsSaved"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_GMNyEBYMEee2NulXX9c5Zg" name="OpenCsv">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_OQ_g0BYMEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_PrqIABYMEee2NulXX9c5Zg" name="OpenXlsx">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_RxkroBYMEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_UYLhgBYMEee2NulXX9c5Zg" name="open" visibility="private">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_X0448BYMEee2NulXX9c5Zg" name="filename">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_cEvkkBYMEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_epW2YBYMEee2NulXX9c5Zg" name="SaveXlsx">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_g2KsMBYMEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_ij1u8BYMEee2NulXX9c5Zg" name="SaveCsvTo">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_k3M4sBYMEee2NulXX9c5Zg" name="dirname">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_qp_r0BYOEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_moOKYBYMEee2NulXX9c5Zg" name="Close">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_paKtkBYMEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_HxsAcBYfEee2NulXX9c5Zg" name="CsvFileForming" visibility="private">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_PJvzIBYfEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_sWyTEPtaEeaH-IN0Jh3K-w" name="CItem">
         <generalization xmi:type="uml:Generalization" xmi:id="_2mVa0PtbEeaH-IN0Jh3K-w">
@@ -367,6 +497,15 @@
         </ownedAttribute>
         <ownedAttribute xmi:type="uml:Property" xmi:id="_tKaGEAG1Eeel7-djReNT2w" name="strFilename" isReadOnly="true">
           <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_2qhwYBYMEee2NulXX9c5Zg" name="strFileBasename" isReadOnly="true">
+          <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_7xlw0BYMEee2NulXX9c5Zg" name="Saved">
+          <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_a1H7gBYnEee2NulXX9c5Zg" name="bDeleteOnClose">
+          <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
         </ownedAttribute>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_6mc0cAG1Eeel7-djReNT2w" name="OpenCsv">
           <ownedParameter xmi:type="uml:Parameter" xmi:id="__rc_YAG1Eeel7-djReNT2w" direction="return">
@@ -398,6 +537,19 @@
         </ownedOperation>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_D06QsBIgEeemX8eEMcJ_Og" name="MarkAsSaved"/>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_uv5uYBSnEeePxLYfwQWASg" name="AllClear"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_BRr8UBYNEee2NulXX9c5Zg" name="FindCsv">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Fl908BYNEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_iKGuYBYOEee2NulXX9c5Zg" name="SaveCsvTo">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_lfA0sBYOEee2NulXX9c5Zg" name="dirname">
+            <type xmi:type="uml:PrimitiveType" href="VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_m_fwABYOEee2NulXX9c5Zg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_q3mwYP2sEeaF6OxKgFyaSQ" name="CExApplication">
         <generalization xmi:type="uml:Generalization" xmi:id="_Xmx1IAC7Eeel7-djReNT2w">
@@ -640,6 +792,11 @@
             <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
           </ownedParameter>
           <ownedParameter xmi:type="uml:Parameter" xmi:id="_p1TmwAQLEeeYsPThxb0AyQ" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_Zzp2QBYNEee2NulXX9c5Zg" name="Save">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_du2ggBYNEee2NulXX9c5Zg" direction="return">
             <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
           </ownedParameter>
         </ownedOperation>
