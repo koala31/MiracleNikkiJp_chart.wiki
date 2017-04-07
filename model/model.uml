@@ -457,6 +457,24 @@
             <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
           </ownedParameter>
         </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_RL4QgBrhEee129EDwDcFTg" name="listCopy" visibility="private">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_ZxDWkBrhEee129EDwDcFTg" direction="return">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_QvWoYBroEee129EDwDcFTg" name="seq_number">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_V8XukBriEee129EDwDcFTg" name="RowsSetup">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_YaWM4BriEee129EDwDcFTg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_B1ph0BrrEee129EDwDcFTg" name="readSheetProfile" visibility="private">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_ErftkBrrEee129EDwDcFTg" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_qBpAoPtaEeaH-IN0Jh3K-w" name="CBalance">
         <generalization xmi:type="uml:Generalization" xmi:id="_1rrJYPtbEeaH-IN0Jh3K-w">
