@@ -213,6 +213,12 @@
     </packagedElement>
     <packagedElement xmi:type="uml:Usage" xmi:id="_vvbLwPRoEeaappq_EqaKWA" client="_7s78EPRnEeaappq_EqaKWA" supplier="_rYp_0PRoEeaappq_EqaKWA"/>
     <packagedElement xmi:type="uml:Component" xmi:id="_8GdvAPRqEeaappq_EqaKWA" name="MiracleNikkiJp_script.vbs">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_tVc5sCgbEeeBa7yuCi3Bfw" annotatedElement="_bfRxECgVEeeBa7yuCi3Bfw">
+        <body>VBScriptではInterfaceを直接記述できないので、&#xD;
+関数名を合わせることで実現する。&#xD;
+VBScriptは全てObject型で実行時バインディングなので&#xD;
+名前さえ合っていればコールバック可能である。</body>
+      </ownedComment>
       <ownedAttribute xmi:type="uml:Port" xmi:id="_JgGpoPRrEeaappq_EqaKWA" name="処理要求" type="_kR7GUPRrEeaappq_EqaKWA" aggregation="composite"/>
       <packagedElement xmi:type="uml:Class" xmi:id="_mTlXgPaZEeaZrp-2BEdnyw" name="CGlobals">
         <generalization xmi:type="uml:Generalization" xmi:id="_4i3EMPbBEeaPg87DEVXZpQ">
@@ -291,6 +297,8 @@
           <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_27zrYADIEeel7-djReNT2w"/>
           <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_273VwADIEeel7-djReNT2w" value="1"/>
         </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_v_P7kCgdEeeBa7yuCi3Bfw" name="m_objPollService" visibility="private" type="_bfRxECgVEeeBa7yuCi3Bfw"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_VUap8CgYEeeBa7yuCi3Bfw" client="_em0jIPtaEeaH-IN0Jh3K-w" supplier="_bfRxECgVEeeBa7yuCi3Bfw" contract="_bfRxECgVEeeBa7yuCi3Bfw"/>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_2waeQADJEeel7-djReNT2w" name="CmdSetup">
           <ownedParameter xmi:type="uml:Parameter" xmi:id="_HHW3gADKEeel7-djReNT2w" name="status" direction="out">
             <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
@@ -348,6 +356,22 @@
         </ownedOperation>
         <ownedOperation xmi:type="uml:Operation" xmi:id="_l6Dz0BeAEee_H6vcDqefkQ" name="itemMapUpdate" visibility="private">
           <ownedParameter xmi:type="uml:Parameter" xmi:id="_oQCzwBeAEee_H6vcDqefkQ" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_KrvMUCgeEeeBa7yuCi3Bfw" name="Poll_Join">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_KHTXoCggEeeBa7yuCi3Bfw" name="client_obj">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_u4wqUPapEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_MQIFUCggEeeBa7yuCi3Bfw" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_O-xu0CgeEeeBa7yuCi3Bfw" name="Poll_Release">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_PqRQ8CggEeeBa7yuCi3Bfw" name="client_obj">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_u4wqUPapEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_WaGmACggEeeBa7yuCi3Bfw" direction="return">
             <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
           </ownedParameter>
         </ownedOperation>
@@ -488,6 +512,7 @@
             <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
           </ownedParameter>
         </ownedOperation>
+        <ownedReception xmi:type="uml:Reception" xmi:id="_92dqYCgaEeeBa7yuCi3Bfw" name="Poll_Signal" signal="_dXLRYCgWEeeBa7yuCi3Bfw"/>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_qBpAoPtaEeaH-IN0Jh3K-w" name="CBalance">
         <generalization xmi:type="uml:Generalization" xmi:id="_1rrJYPtbEeaH-IN0Jh3K-w">
@@ -546,6 +571,7 @@
             <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
           </ownedParameter>
         </ownedOperation>
+        <ownedReception xmi:type="uml:Reception" xmi:id="_KqD4sCgbEeeBa7yuCi3Bfw" name="Poll_Signal" signal="_dXLRYCgWEeeBa7yuCi3Bfw"/>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_sWyTEPtaEeaH-IN0Jh3K-w" name="CItem">
         <generalization xmi:type="uml:Generalization" xmi:id="_2mVa0PtbEeaH-IN0Jh3K-w">
@@ -622,6 +648,7 @@
             <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_e993APaoEeaPg87DEVXZpQ"/>
           </ownedParameter>
         </ownedOperation>
+        <ownedReception xmi:type="uml:Reception" xmi:id="_NaxFwCgbEeeBa7yuCi3Bfw" name="Poll_Signal" signal="_dXLRYCgWEeeBa7yuCi3Bfw"/>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_q3mwYP2sEeaF6OxKgFyaSQ" name="CExApplication">
         <generalization xmi:type="uml:Generalization" xmi:id="_Xmx1IAC7Eeel7-djReNT2w">
@@ -873,6 +900,30 @@
           </ownedParameter>
         </ownedOperation>
       </packagedElement>
+      <packagedElement xmi:type="uml:Interface" xmi:id="_bfRxECgVEeeBa7yuCi3Bfw" name="IPoll">
+        <nestedClassifier xmi:type="uml:Signal" xmi:id="_dXLRYCgWEeeBa7yuCi3Bfw" name="Poll_Signal"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_y8HO8CgVEeeBa7yuCi3Bfw" name="Poll_Join">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_G4H7UCgfEeeBa7yuCi3Bfw" name="client_obj">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_u4wqUPapEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_Pr43ACgfEeeBa7yuCi3Bfw" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_0YBMQCgVEeeBa7yuCi3Bfw" name="Poll_Release">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_aBs0QCgfEeeBa7yuCi3Bfw" name="client_obj">
+            <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_u4wqUPapEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_jTtyMCgfEeeBa7yuCi3Bfw" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="_pmChUCgeEeeBa7yuCi3Bfw" name="Poll">
+          <ownedParameter xmi:type="uml:Parameter" xmi:id="_xwwDgCgfEeeBa7yuCi3Bfw" direction="return">
+            <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
+          </ownedParameter>
+        </ownedOperation>
+      </packagedElement>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_kR7GUPRrEeaappq_EqaKWA" name="コマンド"/>
     <packagedElement xmi:type="uml:Usage" xmi:id="_AD5YcPRsEeaappq_EqaKWA" client="_JgGpoPRrEeaappq_EqaKWA" supplier="_kR7GUPRrEeaappq_EqaKWA"/>
@@ -924,6 +975,9 @@
       </eAnnotations>
       <ownedEnd xmi:type="uml:Property" xmi:id="_cCzLEAQJEeeYsPThxb0AyQ" type="_mHYxkPtaEeaH-IN0Jh3K-w" association="_cCnk4AQJEeeYsPThxb0AyQ"/>
     </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_WrCeoCgYEeeBa7yuCi3Bfw" client="_mHYxkPtaEeaH-IN0Jh3K-w" supplier="_bfRxECgVEeeBa7yuCi3Bfw"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_VK8IYCgZEeeBa7yuCi3Bfw" client="_qBpAoPtaEeaH-IN0Jh3K-w" supplier="_bfRxECgVEeeBa7yuCi3Bfw"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_VxGJcCgZEeeBa7yuCi3Bfw" client="_sWyTEPtaEeaH-IN0Jh3K-w" supplier="_bfRxECgVEeeBa7yuCi3Bfw"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Actor" xmi:id="_8h1QMOsFEeawNa5hkF0Rkg" name="ユーザ"/>
   <packagedElement xmi:type="uml:Actor" xmi:id="_ADgnMOsGEeawNa5hkF0Rkg" name="開発者">
