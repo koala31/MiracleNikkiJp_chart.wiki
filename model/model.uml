@@ -218,8 +218,11 @@
         <generalization xmi:type="uml:Generalization" xmi:id="_4i3EMPbBEeaPg87DEVXZpQ">
           <general xmi:type="uml:Class" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_0T5l4PbAEeaPg87DEVXZpQ"/>
         </generalization>
-        <ownedAttribute xmi:type="uml:Property" xmi:id="_WAZAYPaaEeaZrp-2BEdnyw" name="Version" visibility="public" isReadOnly="true">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_WAZAYPaaEeaZrp-2BEdnyw" name="Version" visibility="public">
           <type xmi:type="uml:PrimitiveType" href="../MiracleNikkiJp_chart.wiki/model/VBScriptTypes.uml#_qBs48PaiEeaPg87DEVXZpQ"/>
+        </ownedAttribute>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="_Kc-3ECf8EeeBa7yuCi3Bfw" name="ExitWithoutClosingExcel">
+          <type xmi:type="uml:Enumeration" href="VBScriptTypes.uml#_ENxt0PavEeaPg87DEVXZpQ"/>
         </ownedAttribute>
         <nestedClassifier xmi:type="uml:Enumeration" xmi:id="__Hs48Pa7EeaPg87DEVXZpQ" name="MsgBox関数の戻り値の定数">
           <ownedComment xmi:type="uml:Comment" xmi:id="_yYe-4Pa8EeaPg87DEVXZpQ">

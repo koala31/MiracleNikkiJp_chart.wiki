@@ -2927,6 +2927,10 @@
           <element xmi:type="uml:Property" href="model.uml#_WAZAYPaaEeaZrp-2BEdnyw"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_WAkmkfaaEeaZrp-2BEdnyw"/>
         </children>
+        <children xmi:type="notation:Shape" xmi:id="_KdUOQCf8EeeBa7yuCi3Bfw" type="Property_ClassAttributeLabel">
+          <element xmi:type="uml:Property" href="model.uml#_Kc-3ECf8EeeBa7yuCi3Bfw"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_KdUOQSf8EeeBa7yuCi3Bfw"/>
+        </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_mURUAfaZEeaZrp-2BEdnyw"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_mURUAvaZEeaZrp-2BEdnyw"/>
         <styles xmi:type="notation:FilteringStyle" xmi:id="_mURUA_aZEeaZrp-2BEdnyw"/>
