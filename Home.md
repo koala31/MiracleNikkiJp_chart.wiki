@@ -6,6 +6,10 @@
 ベータ初版は、アイテム所有情報のバックアップができるようになってから、
 が良いかなと思っています。これは消えちゃうと、かなりガッカリしちゃうので。
 
+佐衣への連絡は、ここの[Issues](https://github.com/koala31/MiracleNikkiJp_chart/issues)または、Twitterの @koala31 へどうぞ。  
+マストドン、mstdn.jpに参加してみました。 mstdn.jp/@koala31 です。
+まだ手探りな感じですが、投稿毎に公開範囲を指定できるので、
+こちらの方が連絡しやすいという方もいらっしゃるかな? よろしかったら、マストドンでもどうぞ。
 
 ## メモ置き場
 予定と進捗は[プロジェクト](https://github.com/koala31/MiracleNikkiJp_chart/projects/1)のページへ
